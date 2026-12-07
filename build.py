@@ -46,11 +46,20 @@ if REL42:
     PATCHER = REPO + '/releases/download/v4.2/swos-9697-mod-patcher.html'
     RELEASE_PAGE = REPO + '/releases/tag/v4.2'
     PATCHER_MD5 = 'f4a79ea29ce3997cdf2f1098024d14d9'    # = git show 951d82e:release/swos-9697-mod-patcher.html (sha256 = the GitHub asset's)
+# 4.3 (released on GitHub 2026-12-07, main = v4.3 = f3226a8): the v4.3 download, the home's 'out now: 4.3' panel, the 4.3 news
+REL43 = True   # 4.3 live: Davide 'vai naturalmente pubblica anche sul sito immediatamente dopo' 07/12
+import o43                                                  # noqa: E402
+if REL43:
+    PATCHER = REPO + '/releases/download/v4.3/swos-9697-mod-patcher.html'
+    RELEASE_PAGE = REPO + '/releases/tag/v4.3'
+    PATCHER_MD5 = 'c7b8420eff99bc10c0fbe06422a8efb4'    # = git show f3226a8:release/swos-9697-mod-patcher.html (GitHub asset 15632880 B)
 for _l in LANGS:
     T[_l]['nav_gameplay'] = gameplay.P[_l]['nav']
     if REL42:
         T[_l].update(gameplay.P[_l]['over'])
-NEWS_CUR = '4.2' if REL42 else '4.1.2'                 # the version on /news/ (the others under /news/<ver>/)
+    if REL43:
+        T[_l].update(out_sub=o43.O43[_l]['out_sub43'], cur40=o43.O43[_l]['cur43'], news_title43=o43.O43[_l]['news_title43'])
+NEWS_CUR = '4.3' if REL43 else ('4.2' if REL42 else '4.1.2')                 # the version on /news/ (the others under /news/<ver>/)
 WINNERS = 'full'        # 'none': no page tonight (4.0.1 lists the page) · 'page': page without season-end titles (block on,
                         # 4.0.1 lists the titles) · 'full': page + titles (block on, nothing in 4.0.1)
 WINNERS_40 = WINNERS in ('page', 'full')
@@ -171,7 +180,8 @@ def refresh():
                      ('release/notes-4.1.md', 'notes-4.1.md'),
                      ('release/notes-4.1.1.md', 'notes-4.1.1.md'),
                      ('release/notes-4.1.2.md', 'notes-4.1.2.md'),
-                     ('release/notes-4.2.md', 'notes-4.2.md')]:
+                     ('release/notes-4.2.md', 'notes-4.2.md'),
+                     ('release/notes-4.3.md', 'notes-4.3.md')]:
         open(os.path.join(DATA, 'next', dst), 'w', encoding='utf-8').write(md.strip_comments(show(src)))
     # the in-game FORMAT texts and the countries' names, with the mod's own tools (exported, never run in the repo)
     with tempfile.TemporaryDirectory() as tmp:
@@ -427,6 +437,9 @@ RELEASED_401 = True    # flip when 4.0.1 is on GitHub: Joypad headline + 'what's
 
 def roadmap(t):
     """'Coming next' panel: the plan of 12/11 (4.2, Eccellenza after it, 4.3; 5.0 = next_text). After 4.2: 4.3 first."""
+    if REL43:
+        o = o43.O43[[k for k in o43.O43 if T[k] is t][0]]
+        return f'<p><span class="next-tag px">5.0</span> <strong>{esc(o["road50_tag"])}</strong> {esc(o["road50"])}</p>'
     if REL42:
         return f'<p><span class="next-tag px">4.3</span> <strong>{esc(t["road43_tag"])}</strong> {esc(t["road43"])}</p>'
     return (f'<p><span class="next-tag px">4.2</span> {esc(t["road42"])}</p>'
@@ -446,6 +459,13 @@ def out42(lang):
     if not REL42:
         return ''
     g, t = gameplay.P[lang], T[lang]
+    if REL43:
+        o = o43.O43[lang]
+        return (f'<section class="wrap"><div class="panel next"><h2 id="out43" style="margin-top:0">{esc(o["h43"])}</h2>'
+                f'<p>{esc(o["p43"])}</p><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in o['list43']) + '</ul>'
+                f'<p class="cta" style="justify-content:flex-start"><a class="btn blue" href="/{lang}/news/">{esc(t["news_title43"])}</a>'
+                f'<a class="btn green" href="/{lang}/gameplay/">{esc(g["title"])}</a>'
+                f'<a class="btn blue" href="{RELEASE_PAGE}">{esc(t["cur40"])}</a></p></div></section>\n')
     return (f'<section class="wrap"><div class="panel next"><h2 id="out42" style="margin-top:0">{esc(g["h42"])}</h2>'
             f'<p>{esc(g["p42"])}</p><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in g['list42']) + '</ul>'
             f'<p class="cta" style="justify-content:flex-start"><a class="btn green" href="/{lang}/gameplay/">{esc(g["title"])}</a>'
@@ -567,7 +587,7 @@ def home(d, lang):
 <p class="lead">{esc(t['lead'])}</p>
 <div class="cta">
 {dl_btn}
-{f'<a class="btn blue" href="/{lang}/news/">{esc(t["news_title42" if REL42 else "news_title412"])}</a>' if CONTENT_40 else ''}
+{f'<a class="btn blue" href="/{lang}/news/">{esc(t["news_title43" if REL43 else ("news_title42" if REL42 else "news_title412")])}</a>' if CONTENT_40 else ''}
 <a class="btn orange" href="#install">{esc(t['how'])}</a>
 <a class="btn blue" href="/{lang}/countries/">{esc(t['see_world'])}</a>
 </div>
@@ -976,7 +996,7 @@ def news_page(d, lang, ver=None):
     t = T[lang]
     ver = ver or NEWS_CUR
     src = split_langs(open(os.path.join(DATA, 'next', f'notes-{ver}.md'), encoding='utf-8').read())
-    title = {'4.2': t.get('news_title42', ''), '4.1.2': t['news_title412'], '4.1.1': t['news_title411'], '4.1': t['news_title41'], '4.0.5': t['news_title405'], '4.0.2': t['news_title402'], '4.0.1': t['news_title401']}.get(ver, t['news_title'])
+    title = {'4.3': t.get('news_title43', ''), '4.2': t.get('news_title42', ''), '4.1.2': t['news_title412'], '4.1.1': t['news_title411'], '4.1': t['news_title41'], '4.0.5': t['news_title405'], '4.0.2': t['news_title402'], '4.0.1': t['news_title401']}.get(ver, t['news_title'])
     path = 'news/' if ver == NEWS_CUR else f'news/{ver}/'
     bl = md.blocks(src['it' if lang == 'it' else 'en'])
     if bl and bl[0][0] == 'h':
@@ -993,7 +1013,7 @@ def news_page(d, lang, ver=None):
                f'<p><span class="btn green soon-btn disabled" aria-disabled="true">{esc(t["dl"])}<small>{esc(t["dl_with40"])}</small></span></p>')
             + (f'{main_menu(lang).replace("<section class=\"wrap\">", "").replace("</section>", "")}{winners_block(lang)}' if ver == '4.0' else '')
             + f'{md.render(bl, _notes_link(lang), shift=-1)}'
-            + (f'<p class="cta">' + ''.join(f'<a class="btn blue" href="/{lang}/news/{v}/">{esc(n)}</a>' for v, n in ((('4.1.2', t['news_title412']),) if REL42 else ()) + (('4.1.1', t['news_title411']), ('4.1', t['news_title41']), ('4.0.5', t['news_title405']), ('4.0.2', t['news_title402']), ('4.0.1', t['news_title401']), ('4.0', t['news_title'])) if v != ver) + '</p>' if ver == NEWS_CUR else '') + '</div>')
+            + (f'<p class="cta">' + ''.join(f'<a class="btn blue" href="/{lang}/news/{v}/">{esc(n)}</a>' for v, n in ((('4.2', t['news_title42']),) if REL43 else ()) + ((('4.1.2', t['news_title412']),) if REL42 else ()) + (('4.1.1', t['news_title411']), ('4.1', t['news_title41']), ('4.0.5', t['news_title405']), ('4.0.2', t['news_title402']), ('4.0.1', t['news_title401']), ('4.0', t['news_title'])) if v != ver) + '</p>' if ver == NEWS_CUR else '') + '</div>')
     return page(lang, path, title, body)
 
 
@@ -1085,6 +1105,8 @@ def build():
             pages['install/'] = install_page(d, lang)
         if CONTENT_40:
             pages['news/'] = news_page(d, lang)
+            if REL43:
+                pages['news/4.2/'] = news_page(d, lang, '4.2')
             if REL42:
                 pages['news/4.1.2/'] = news_page(d, lang, '4.1.2')
                 pages['gameplay/'] = gameplay_page(lang)
