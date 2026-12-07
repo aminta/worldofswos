@@ -2702,5 +2702,501 @@
  "e0b5cbf3909a": {
   "en": "- In short: CPU defenders press and cover more (fewer 'skittles' standing still near you), but they still don't tackle more often.",
   "t": "- En bref : les défenseurs de l'ordinateur pressent et couvrent davantage (moins de « quilles » plantées sans bouger près de vous), mais ils ne taclent toujours pas plus souvent."
+ },
+ "2a310e88d493": {
+  "en": "SWOS 96/97 Mod 4.3",
+  "t": "SWOS 96/97 Mod 4.3"
+ },
+ "bedb85cb6d8f": {
+  "en": "Database editor (EDIT CUSTOM TEAMS > DATABASE)",
+  "t": "Éditeur de base de données (EDIT CUSTOM TEAMS > DATABASE)"
+ },
+ "aefeb3c4b777": {
+  "en": "edits the players of the real teams, 1996-97 or World 2026-27 (the main menu's world setting): names, value and skills as in EDIT CUSTOM TEAMS, and the role of an outfield player: FIRE on his role (the letters at the end of his row) gives the next of RB LB D RW LW M A. A goalkeeper stays a goalkeeper and an outfield player never becomes one. A new role changes where the player plays when ROLES is on and how the computer uses him; value, skills and stars stay the same. Every team keeps at least 2 defenders (RB LB D), 2 midfielders (RW LW M) and 2 forwards (A) among its 16: a change that would leave fewer is refused with a message, and the player goes back to his line's first role. Kits stay as they are there; team name, coach, faces and shirt numbers change as in EDIT CUSTOM TEAMS; RESET TEAM brings the team back as the game has it, and DB in the top right corner shows you are editing the database. Leaving the editor with unsaved changes asks SAVE or ABORT: SAVE writes DBEDIT.EDT in one safe step (a damaged old file is kept as DBEDIT.BAD); when 2048 players are already changed the database is full and OK says so. EXPORT, IMPORT and MERGE, in the same menu, share the database as a NAME.EDT file in the game folder: EXPORT saves it under a name you choose, IMPORT replaces your changes with the file's (after a confirmation), MERGE adds the file's changes to yours (where both change the same player, the file's version wins; if the two together pass 2048 players nothing is merged and DATABASE FULL says so). A damaged or unknown file is refused with INVALID FILE and nothing changes; the names DBEDIT and CUSTOMS are reserved (the game's own files). Under SWOS++, IMPORT and MERGE are not available (a message says so); EXPORT works.",
+  "t": "modifie les joueurs des vraies équipes, 1996-97 ou Monde 2026-27 (le réglage du monde du menu principal) : noms, valeur et compétences comme dans EDIT CUSTOM TEAMS, et le poste d'un joueur de champ : FIRE sur son poste (les lettres à la fin de sa ligne) donne le suivant parmi RB LB D RW LW M A. Un gardien reste gardien et un joueur de champ ne le devient jamais. Un nouveau poste change l'endroit où le joueur joue quand APTITUDES PAR POSTE est activé et la façon dont l'ordinateur l'utilise ; valeur, compétences et étoiles ne changent pas. Chaque équipe garde au moins 2 défenseurs (RB LB D), 2 milieux (RW LW M) et 2 attaquants (A) parmi ses 16 : un changement qui en laisserait moins est refusé avec un message, et le joueur revient au premier poste de sa ligne. Les maillots restent tels qu'ils sont là ; le nom de l'équipe, l'entraîneur, les visages et les numéros de maillot se changent comme dans EDIT CUSTOM TEAMS ; RESET TEAM remet l'équipe comme le jeu l'a, et DB dans le coin en haut à droite montre que vous modifiez la base de données. Quitter l'éditeur avec des changements non sauvegardés demande SAVE ou ABORT : SAVE écrit DBEDIT.EDT en une seule étape sûre (un ancien fichier endommagé est gardé sous le nom DBEDIT.BAD) ; quand 2 048 joueurs sont déjà modifiés, la base est pleine et OK le dit. EXPORT, IMPORT et MERGE, dans le même menu, partagent la base sous forme de fichier NAME.EDT dans le dossier du jeu : EXPORT l'enregistre sous un nom de votre choix, IMPORT remplace vos changements par ceux du fichier (après une confirmation), MERGE ajoute les changements du fichier aux vôtres (quand les deux modifient le même joueur, la version du fichier l'emporte ; si les deux ensemble dépassent 2 048 joueurs, rien n'est fusionné et DATABASE FULL le dit). Un fichier endommagé ou inconnu est refusé avec INVALID FILE et rien ne change ; les noms DBEDIT et CUSTOMS sont réservés (les fichiers propres du jeu). Avec SWOS++, IMPORT et MERGE ne sont pas disponibles (un message le dit) ; EXPORT fonctionne."
+ },
+ "230450ebc4c3": {
+  "en": "Every field of a player is its own stop",
+  "t": "Chaque champ d'un joueur est un arrêt à part"
+ },
+ "0b1a5eb59e54": {
+  "en": "in EDIT CUSTOM TEAMS and in the DATABASE editor a player's row reads, left to right, FACE, SHIRT NUMBER, NAME, STARS and ROLE, and the cursor stops on each of them: move onto one and press FIRE to change that one only. FACE gives the next look (hair and skin); NUMBER is typed or set with UP / DOWN, and a number another player already has swaps with his; NAME is typed; STARS as below; ROLE gives the next of RB LB D RW LW M A (in custom teams too, with the same rules as in the database). The TEAM NAME and the COACH can be changed in the database as well. A name needs at least one letter or digit and only the characters the game can show: otherwise INVALID NAME, and the old name comes back. Renaming a club changes its name only: its kits, its goalkeeper's kit and its history stay with it.",
+  "t": "dans EDIT CUSTOM TEAMS et dans l'éditeur DATABASE, la ligne d'un joueur se lit, de gauche à droite, FACE, SHIRT NUMBER, NAME, STARS et ROLE, et le curseur s'arrête sur chacun : placez-vous sur l'un d'eux et appuyez sur FIRE pour changer celui-là seulement. FACE donne le look suivant (cheveux et peau) ; le NUMBER se tape ou se règle avec HAUT / BAS, et un numéro qu'un autre joueur a déjà est échangé avec lui ; le NAME se tape ; STARS comme ci-dessous ; ROLE donne le suivant parmi RB LB D RW LW M A (aussi dans les équipes personnalisées, avec les mêmes règles que dans la base de données). Le nom de l'équipe (TEAM NAME) et l'entraîneur (COACH) peuvent aussi être changés dans la base de données. Un nom demande au moins une lettre ou un chiffre et seulement des caractères que le jeu sait afficher : sinon INVALID NAME, et l'ancien nom revient. Renommer un club ne change que son nom : ses maillots, le maillot de son gardien et son histoire restent avec lui."
+ },
+ "3390ea3684df": {
+  "en": "The transfer market in World 2026-27 careers",
+  "t": "Le marché des transferts dans les carrières Monde 2026-27"
+ },
+ "bbc1de2d5d91": {
+  "en": "Every new World 2026-27 career now starts with the transfer market of this version: your club has no limit of 6 purchases and 6 sales, buys only in the real transfer windows, and players' ages show on screen (all below). It is on by itself; there is nothing to choose when you start a career. The computer's clubs still trade among themselves as in 4.2. A World 2026-27 career started before 4.3 gets it too, from the end of the season you are playing: until then it plays as before, with no message, and at that season end the computer clubs' market is prepared, once per career: a PLEASE WAIT: PREPARING MARKET line shows meanwhile, up to about half a minute in DOSBox and up to about a minute on slower machines such as a MiSTer (the game is not stuck). Players you had sold before 4.3 may show up as free agents when the market starts. Under SWOS++ it works the same way.",
+  "t": "Chaque nouvelle carrière Monde 2026-27 démarre maintenant avec le marché des transferts de cette version : votre club n'a plus la limite de 6 achats et 6 ventes, n'achète que pendant les vraies périodes de transferts, et l'âge des joueurs s'affiche à l'écran (tout ci-dessous). Il est activé tout seul ; il n'y a rien à choisir en commençant une carrière. Les clubs de l'ordinateur continuent d'échanger entre eux comme en 4.2. Une carrière Monde 2026-27 commencée avant la 4.3 l'obtient aussi, à partir de la fin de la saison en cours : jusque-là elle se joue comme avant, sans message, et à cette fin de saison le marché des clubs de l'ordinateur est préparé, une seule fois par carrière : une ligne PLEASE WAIT: PREPARING MARKET s'affiche pendant ce temps, jusqu'à une demi-minute environ dans DOSBox et jusqu'à une minute environ sur des machines plus lentes comme une MiSTer (le jeu n'est pas bloqué). Les joueurs que vous aviez vendus avant la 4.3 peuvent réapparaître comme agents libres au début du marché. Avec SWOS++, cela fonctionne de la même façon."
+ },
+ "eef1c6acf798": {
+  "en": "Your own transfers: no limit of 6 purchases + 6 sales, no limit of 2 deals between matches",
+  "t": "Vos propres transferts : plus de limite de 6 achats + 6 ventes, plus de limite de 2 négociations entre les matchs"
+ },
+ "575e089aa7d2": {
+  "en": "In a World 2026-27 career your club no longer has a limit of 6 purchases and 6 sales a season: the chairman's message refusing more purchases or sales no longer comes, and offers for your players, and players offered to you, keep coming all season. Real football has no such count. You can also make as many deals as you like between two matches: the original allowed two, then the chairman said there was no more time to negotiate before the next game. Your squad still holds at most 30 players. With GAMEPLAY ORIGINAL the original limits stay.",
+  "t": "Dans une carrière Monde 2026-27, votre club n'a plus de limite de 6 achats et 6 ventes par saison : le message du président qui refusait de nouveaux achats ou ventes ne vient plus, et les offres pour vos joueurs, ainsi que les joueurs qui vous sont proposés, continuent d'arriver toute la saison. Le vrai football n'a pas un tel compte. Vous pouvez aussi conclure autant d'affaires que vous voulez entre deux matchs : l'original en permettait deux, puis le président disait qu'il n'y avait plus le temps de négocier avant le match suivant. Votre effectif garde au plus 30 joueurs. Avec GAMEPLAY ORIGINAL, les limites d'origine restent."
+ },
+ "ca45f63c6361": {
+  "en": "A longer transfer list (asked by Enzo)",
+  "t": "Une liste des transferts plus longue (demandé par Enzo)"
+ },
+ "48d8d9be0d35": {
+  "en": "In a World 2026-27 career the players you put on the transfer list are no longer limited to 5: the list holds your squad size minus 16, at least 5 and at most 32 (a squad of 25 lists 9, a squad of 30 lists 14), so selling all of them still leaves you 16 players, a full team and bench. With more than 5 the list scrolls: DOWN on its last row, UP on its first. With GAMEPLAY ORIGINAL you see 5, as in the original game; the others are kept and come back when you switch back. The whole list is saved with the career.",
+  "t": "Dans une carrière Monde 2026-27, les joueurs que vous mettez sur la liste des transferts ne sont plus limités à 5 : la liste contient la taille de votre effectif moins 16, au moins 5 et au plus 32 (un effectif de 25 en liste 9, un effectif de 30 en liste 14), de sorte que vendre tous ces joueurs vous laisse toujours 16 joueurs, une équipe complète avec son banc. Avec plus de 5, la liste défile : BAS sur sa dernière ligne, HAUT sur sa première. Avec GAMEPLAY ORIGINAL vous en voyez 5, comme dans le jeu original ; les autres sont conservés et reviennent quand vous repassez en arrière. La liste entière est sauvegardée avec la carrière."
+ },
+ "9a4028ad167f": {
+  "en": "Transfer windows",
+  "t": "Périodes de transferts"
+ },
+ "e53eacf09df6": {
+  "en": "In a World 2026-27 career you can buy players only while your country's transfer window is open: summer and winter, with the real 2026-27 dates. Outside it the chairman tells you the transfer window is closed. Offers for your players come only from clubs whose own window is open, so you can sell abroad while the buying club's window is open (FIFA rules: only the buying club's window counts). Youth signings are allowed in any week. The computer's clubs still trade among themselves as in 4.2. The windows can be switched off in OPTIONS (TRANSFER WINDOWS = NO). With GAMEPLAY ORIGINAL there are no windows, as in the original game.",
+  "t": "Dans une carrière Monde 2026-27, vous ne pouvez acheter des joueurs que pendant que la période de transferts de votre pays est ouverte : été et hiver, avec les vraies dates 2026-27. En dehors, le président vous dit que le mercato est fermé. Les offres pour vos joueurs ne viennent que de clubs dont la propre période est ouverte, donc vous pouvez vendre à l'étranger pendant que la période du club acheteur est ouverte (règles de la FIFA : seule compte la période du club acheteur). Les recrutements de jeunes sont permis toutes les semaines. Les clubs de l'ordinateur continuent d'échanger entre eux comme en 4.2. Les périodes peuvent être désactivées dans OPTIONS (TRANSFER WINDOWS = NO). Avec GAMEPLAY ORIGINAL il n'y a pas de périodes, comme dans le jeu original."
+ },
+ "87555213073a": {
+  "en": "A computer club's squad on screen",
+  "t": "L'effectif d'un club de l'ordinateur à l'écran"
+ },
+ "4a73b385add4": {
+  "en": "In a World 2026-27 career a computer club's squad screen shows its 16 best players by role, always with two goalkeepers, the first one in goal; the others stay in the club and can come into the 16 later, for example when you buy one of its players. A player keeps his place in the list while he stays; a new one, such as a player you sell to that club, takes the place, and the shirt number, of the player he replaces. A new player in a place that was empty takes number 1 if he is a goalkeeper and 1 is free, otherwise the first free number from 12 up. A club promoted or relegated between Serie C and Serie D keeps its own players.",
+  "t": "Dans une carrière Monde 2026-27, l'écran d'effectif d'un club de l'ordinateur montre ses 16 meilleurs joueurs par poste, toujours avec deux gardiens, le premier dans le but ; les autres restent au club et peuvent entrer dans les 16 plus tard, par exemple quand vous achetez l'un de ses joueurs. Un joueur garde sa place dans la liste tant qu'il reste ; un nouveau, comme un joueur que vous vendez à ce club, prend la place, et le numéro de maillot, du joueur qu'il remplace. Un nouveau joueur dans une place restée vide prend le numéro 1 s'il est gardien et que le 1 est libre, sinon le premier numéro libre à partir de 12. Un club promu ou relégué entre la Serie C et la Serie D garde ses propres joueurs."
+ },
+ "3bd6a155f767": {
+  "en": "Friendlies and the bench (reported by Enzo De Luca)",
+  "t": "Matchs amicaux et banc (signalé par Enzo De Luca)"
+ },
+ "bcd28a8401e7": {
+  "en": "the pre-season friendlies of a career in the World 2026-27 now use the bench of the two clubs' leagues, as the friendlies of the main menu do; an injured or suspended reserve no longer stops PLAY MATCH, he is just left out of the match. Friendlies between Serie D clubs use the Serie D bench of 9 (they played with 5 before).",
+  "t": "les matchs amicaux de préparation d'une carrière dans le Monde 2026-27 utilisent maintenant le banc des championnats des deux clubs, comme les matchs amicaux du menu principal ; un remplaçant blessé ou suspendu n'empêche plus PLAY MATCH, il est simplement laissé en dehors du match. Les matchs amicaux entre clubs de Serie D utilisent le banc de 9 de la Serie D (ils jouaient avant avec 5)."
+ },
+ "fc0933cae554": {
+  "en": "Substitutions on the competition info screen",
+  "t": "Les remplacements sur l'écran d'infos de la compétition"
+ },
+ "8b20d9b190fc": {
+  "en": "The substitutions line of the COMPETITION INFO screen (STATS) of a league, cup or tournament of the World 2026-27 now shows the real rule: how many players may be substituted and how many you can name on the bench (for example 5 of 15 in Serie A, 5 of 12 in the Champions League), as the match itself uses. The same screen's RELEGATED TEAMS still counts the direct relegations only (Serie A shows 2, 3 go down). Serie A's third relegation: the 18th goes down with the 19th and 20th, unless the 17th and 18th finish level on points; then they play the SERIE A RELEGATION PLAY-OFF, as in FIGC Comunicato Ufficiale 244/A: two legs and, if level on aggregate, penalties (no extra time, no away goals). It is not played when one of the two clubs is in the final of a UEFA cup: the better placed stays up.",
+  "t": "la ligne des remplacements de l'écran COMPETITION INFO (STATS) d'un championnat, d'une coupe ou d'un tournoi du Monde 2026-27 montre maintenant la vraie règle : combien de joueurs peuvent être remplacés et combien vous pouvez en nommer sur le banc (par exemple 5 sur 15 en Serie A, 5 sur 12 en Ligue des champions), comme le match lui-même les utilise. La ligne RELEGATED TEAMS du même écran ne compte toujours que les relégations directes (la Serie A affiche 2, alors que 3 descendent). La troisième relégation de la Serie A : le 18e descend avec le 19e et le 20e, sauf si le 17e et le 18e terminent à égalité de points ; ils jouent alors le SERIE A RELEGATION PLAY-OFF, comme dans le Comunicato Ufficiale 244/A de la FIGC : deux matchs et, en cas d'égalité sur l'ensemble, tirs au but (pas de prolongation, pas de but à l'extérieur). Il n'est pas joué quand l'un des deux clubs est en finale d'une coupe de l'UEFA : le mieux classé se maintient."
+ },
+ "af6e126ffdf4": {
+  "en": "Players' ages on screen",
+  "t": "L'âge des joueurs à l'écran"
+ },
+ "1e1dc952d1ce": {
+  "en": "In the transfer lists, in other clubs' squads and on the offer screens, a player's age now follows his club, for example (JUVENTUS) 31. In OPTIONS, a new row **PLAYERS COLUMN** (COLONNA GIOCATORI, COLONNE JOUEURS, SPIELERSPALTE) switches the right-hand column of your squad, of the squad screen before a match and of the tactics list between **VALUE** and **AGE** (VALORE / ETA', VALEUR / AGE, WERT / ALTER). You can also switch it right on your squad screen or on the screen before a match: press FIRE on your team's name at the top (with the joystick or pad, go up from the first player; before a match, up to the kits button and then right). It is the same setting as the row in OPTIONS. The choice is saved with the career; a new career starts with the one set in OPTIONS. A player's age is the one he reaches in 2026, the career's first year, and it stays the same season after season. Ages are shown in World 2026-27 careers started with 4.3, never for players whose birth year is not known or that the game itself makes up. The age is kept in a spare byte of each player's record, so saves do not grow.",
+  "t": "Dans les listes de transferts, dans les effectifs des autres clubs et sur les écrans d'offres, l'âge d'un joueur suit maintenant son club, par exemple (JUVENTUS) 31. Dans OPTIONS, une nouvelle ligne **COLONNES JOUEURS** fait passer la colonne de droite de votre effectif, de l'écran d'effectif avant un match et de la liste des tactiques entre **VALEUR** et **AGE**. Vous pouvez aussi la changer directement sur votre écran d'effectif ou sur l'écran avant un match : appuyez sur FIRE sur le nom de votre équipe en haut (avec le joystick ou la manette, montez depuis le premier joueur ; avant un match, montez jusqu'au bouton des maillots puis allez à droite). C'est le même réglage que la ligne dans OPTIONS. Le choix est sauvegardé avec la carrière ; une nouvelle carrière démarre avec celui réglé dans OPTIONS. L'âge d'un joueur est celui qu'il atteint en 2026, la première année de la carrière, et il reste le même saison après saison. Les âges s'affichent dans les carrières Monde 2026-27 commencées avec la 4.3, jamais pour les joueurs dont l'année de naissance n'est pas connue ou que le jeu invente lui-même. L'âge est gardé dans un octet libre de la fiche de chaque joueur, donc les sauvegardes ne grossissent pas."
+ },
+ "03aaad911546": {
+  "en": "Opponent style (GAMEPLAY > OPPONENT STYLE, page 2; in preparation)",
+  "t": "Style de l'adversaire (GAMEPLAY > OPPONENT STYLE, page 2 ; en préparation)"
+ },
+ "cfb4e0acf69d": {
+  "en": "The computer team you play against can play a style of its own. With **NO** (the default) it plays as in the original game; **BY CLUB** gives each club its own style (in preparation); the other values give every computer opponent the same style. **LONG BALL**: long balls forward instead of short passes. **HIGH PRESS**: it closes you down fast. **COUNTER**: it wins the ball and goes forward quickly. **PHYSICAL**: the computer tackles from further away and more often from behind, so there are more fouls, and more cards. **POSSESSION**: in preparation. It works with every DRIBBLING setting, CLASSIC too. GAMEPLAY ORIGINAL, SWOS++, training games and matches without a human player keep the original game. Saved with the career; older saves load NO.",
+  "t": "L'équipe de l'ordinateur que vous affrontez peut jouer un style qui lui est propre. Avec **NO** (la valeur par défaut) elle joue comme dans le jeu original ; **BY CLUB** donne à chaque club son propre style (en préparation) ; les autres valeurs donnent à chaque adversaire de l'ordinateur le même style. **LONG BALL** : longs ballons vers l'avant au lieu de passes courtes. **HIGH PRESS** : elle vous met la pression vite. **COUNTER** : elle récupère le ballon et monte vite. **PHYSICAL** : l'ordinateur tacle de plus loin et plus souvent par derrière, donc il y a plus de fautes, et plus de cartons. **POSSESSION** : en préparation. Cela marche avec tous les réglages de DRIBBLE, CLASSIQUE aussi. GAMEPLAY ORIGINAL, SWOS++, les matchs d'entraînement et les matchs sans joueur humain gardent le jeu original. Sauvegardé avec la carrière ; les anciennes sauvegardes se chargent avec NO."
+ },
+ "42aa1da08d3d": {
+  "en": "Player strength in EDIT CUSTOM TEAMS (idea of Gianfranco)",
+  "t": "La force des joueurs dans EDIT CUSTOM TEAMS (idée de Gianfranco)"
+ },
+ "030e8821a696": {
+  "en": "every player now shows his value as the game's own stars (the ones on the squad screens of friendlies and cups, half a star to five). FIRE on a player's stars (their own stop on his row) lights them: UP / DOWN raise or lower him by half a star, and his seven skills follow together, so he really plays better or worse, not just costs more. FIRE on the lit stars opens a panel with the seven skills one by one (UP / DOWN choose a skill, LEFT / RIGHT set it from 0 to 7, his key skills in yellow stay key skills); the value is always the sum of the skills, as in the original game. A goalkeeper has seven skills of his own instead (distribution, kicking, high balls, one on one, handling, diving, reflexes): his panel opens on his value, DOWN reaches his skills. The first time you change one, all seven start from his value, so he plays the same until you move them; his value stays as you set it, and once he has skills UP / DOWN on his stars move all seven by one. They count with GAMEPLAY > KEEPERS: BY SKILLS; with KEEPERS: ORIGINAL (the default) his saves follow his value, as in the original game (his kicking and passing follow his skills either way, as they always did). ENTER keeps the change, ESC undoes it. The edits are saved with the team as usual (CUSTOMS.EDT, same file format). A custom team can also be picked in a career, so an edited team is stronger there too.",
+  "t": "chaque joueur affiche maintenant sa valeur sous forme des étoiles propres au jeu (celles des écrans d'effectif des matchs amicaux et des coupes, de une demi-étoile à cinq). FIRE sur les étoiles d'un joueur (elles ont leur propre arrêt sur sa ligne) les allume : HAUT / BAS l'augmentent ou le diminuent d'une demi-étoile, et ses sept compétences suivent ensemble, donc il joue vraiment mieux ou moins bien, il ne coûte pas seulement plus cher. FIRE sur les étoiles allumées ouvre un panneau avec les sept compétences une par une (HAUT / BAS choisissent une compétence, GAUCHE / DROITE la règlent de 0 à 7, ses compétences clés en jaune restent des compétences clés) ; la valeur est toujours la somme des compétences, comme dans le jeu original. Un gardien a à la place sept compétences à lui (distribution, jeu au pied, ballons hauts, un contre un, prise de balle, plongeon, réflexes) : son panneau s'ouvre sur sa valeur, BAS atteint ses compétences. La première fois que vous en changez une, les sept partent de sa valeur, donc il joue pareil jusqu'à ce que vous les déplaciez ; sa valeur reste comme vous l'avez réglée, et une fois qu'il a des compétences, HAUT / BAS sur ses étoiles déplacent les sept d'un cran. Elles comptent avec GAMEPLAY > KEEPERS: BY SKILLS ; avec KEEPERS: ORIGINAL (la valeur par défaut) ses arrêts suivent sa valeur, comme dans le jeu original (son jeu au pied et ses passes suivent de toute façon ses compétences, comme toujours). ENTRÉE garde le changement, ESC l'annule. Les modifications sont sauvegardées avec l'équipe comme d'habitude (CUSTOMS.EDT, même format de fichier). Une équipe personnalisée peut aussi être choisie dans une carrière, donc une équipe modifiée y est plus forte aussi."
+ },
+ "5c03bc526423": {
+  "en": "Goalkeeper skills (idea by David; GAMEPLAY > KEEPERS: ORIGINAL / BY SKILLS, default ORIGINAL = saves by value, as in the original game)",
+  "t": "Compétences des gardiens (idée de David ; GAMEPLAY > KEEPERS: ORIGINAL / BY SKILLS, par défaut ORIGINAL = arrêts selon la valeur, comme dans le jeu original)"
+ },
+ "3ea398f621fd": {
+  "en": "with BY SKILLS a goalkeeper who has skills of his own plays by them instead of by his value alone: diving (speed) = how fast and how far he dives, reflexes (finishing) = how early he reacts to a shot, handling (ball control) = catches instead of parries, one on one (tackling) = point-blank saves, high balls (heading) = how high he comes for a cross (from a little lower than today at 0 to a little higher at 7), each plus the same match bonus his value gets today (+1 or +2, +1 against a player-coach). Distribution and kicking (passing, shooting) already counted in the original game, for every player and for keepers too: they do not depend on the option. A goalkeeper whose seven skills are all 0 plays by his value whatever the option, exactly as before; so do all keepers with GAMEPLAY ORIGINALE, with SWOS++ and in a training game. All keepers of the mod's own worlds and packs now have all seven at 0, like almost every keeper of the original teams: in 4.2 many of them (the 1996-97 expansions, Europe 1984-85, the historic and generated clubs) carried skill values copied by accident from the outfield ratings, which made them run faster and kick and pass farther than the original game's keepers; now they move and kick like the original ones. Keepers you rate yourself in EDIT CUSTOM TEAMS keep their skills. His value (price) never follows his skills. The choice is saved with the career (same save format: older saves load KEEPERS: ORIGINAL).",
+  "t": "avec BY SKILLS, un gardien qui a des compétences à lui joue d'après elles et non d'après sa seule valeur : plongeon (vitesse) = à quelle vitesse et à quelle distance il plonge, réflexes (finition) = à quel moment il réagit à un tir, prise de balle (contrôle du ballon) = il capte au lieu de repousser, un contre un (tacle) = arrêts à bout portant, ballons hauts (jeu de tête) = à quelle hauteur il sort sur un centre (d'un peu plus bas qu'aujourd'hui à 0 à un peu plus haut à 7), chacune plus le même bonus de match que sa valeur reçoit aujourd'hui (+1 ou +2, +1 contre un joueur-entraîneur). La distribution et le jeu au pied (passe, tir) comptaient déjà dans le jeu original, pour tous les joueurs et pour les gardiens aussi : ils ne dépendent pas de l'option. Un gardien dont les sept compétences sont toutes à 0 joue d'après sa valeur quelle que soit l'option, exactement comme avant ; de même tous les gardiens avec GAMEPLAY ORIGINAL, avec SWOS++ et dans un match d'entraînement. Tous les gardiens des mondes et des packs propres au mod ont maintenant leurs sept à 0, comme presque tous les gardiens des équipes originales : en 4.2, beaucoup d'entre eux (les extensions 1996-97, Europe 1984-85, les clubs historiques et générés) portaient des valeurs de compétences copiées par accident des notes des joueurs de champ, ce qui les faisait courir plus vite et dégager et passer plus loin que les gardiens du jeu original ; maintenant ils bougent et dégagent comme les originaux. Les gardiens que vous notez vous-même dans EDIT CUSTOM TEAMS gardent leurs compétences. Sa valeur (prix) ne suit jamais ses compétences. Le choix est sauvegardé avec la carrière (même format de sauvegarde : les anciennes sauvegardes se chargent avec KEEPERS: ORIGINAL)."
+ },
+ "b67f079bb278": {
+  "en": "1996-97 world: positions, nationalities and values of some players corrected",
+  "t": "Monde 1996-97 : postes, nationalités et valeurs de certains joueurs corrigés"
+ },
+ "dfe87c899abb": {
+  "en": "91 players of the original 1996-97 teams, each change checked against a second source (Wikipedia or a football statistics site); where the sources disagreed, a third one decided (national-team caps, the club's history or a statistics site), and a player stays as in the game when no third source settles it. 83 players now have the nationality they really played for, most of them British and Irish players who had the wrong one of the home nations (they now show up for the right national team); Paul Conway (Carlisle) is American. 5 positions: Dragoslav Jevric of Red Star Belgrade is a goalkeeper (the squad held his name twice; the second one is now the keeper), Benjamin Clement (Laval), Sebastian Henriksson (Orgryte) and Karapetyan (Los Angeles) are forwards, Patrick Pothuizen (NEC) is a defender. 3 values: Cafu (Palmeiras) up from 22 to 39, Alvaro Benito (Real Madrid) down from 35 to 9, Andy Gray (Leeds) down from 23 to 8; a player's value is the sum of his skills, so his skills change with it and he really plays better or worse. The full list with every source is in packs/fixes-9697.tsv.",
+  "t": "91 joueurs des équipes originales 1996-97, chaque changement vérifié sur une deuxième source (Wikipédia ou un site de statistiques de football) ; quand les sources n'étaient pas d'accord, une troisième tranchait (sélections en équipe nationale, histoire du club ou site de statistiques), et un joueur reste comme dans le jeu quand aucune troisième source ne tranche. 83 joueurs ont maintenant la nationalité pour laquelle ils ont vraiment joué, la plupart des joueurs britanniques et irlandais qui avaient la mauvaise parmi les nations du Royaume-Uni (ils apparaissent maintenant pour la bonne équipe nationale) ; Paul Conway (Carlisle) est américain. 5 postes : Dragoslav Jevric de l'Étoile rouge de Belgrade est gardien (l'effectif avait son nom deux fois ; le deuxième est maintenant le gardien), Benjamin Clement (Laval), Sebastian Henriksson (Orgryte) et Karapetyan (Los Angeles) sont attaquants, Patrick Pothuizen (NEC) est défenseur. 3 valeurs : Cafu (Palmeiras) de 22 à 39, Alvaro Benito (Real Madrid) de 35 à 9, Andy Gray (Leeds) de 23 à 8 ; la valeur d'un joueur est la somme de ses compétences, donc ses compétences changent avec elle et il joue vraiment mieux ou moins bien. La liste complète avec chaque source est dans packs/fixes-9697.tsv."
+ },
+ "8729132b4e9b": {
+  "en": "Preseason friendly and play-off names after loading a career",
+  "t": "Noms des matchs amicaux de préparation et des barrages après le chargement d'une carrière"
+ },
+ "33b64b39faf9": {
+  "en": "a career saved with another version, or in another language of the game, could show a wrong name on the fixture list for a preseason friendly or a one-match play-off after you loaded it (a few letters of another name, such as \"AMPEONES\" or \"GIORN. 1\"). After loading, the game now writes these names again in the language you are playing.",
+  "t": "une carrière sauvegardée avec une autre version, ou dans une autre langue du jeu, pouvait afficher un mauvais nom dans la liste des rencontres pour un match amical de préparation ou un barrage en un seul match après son chargement (quelques lettres d'un autre nom, comme « AMPEONES » ou « GIORN. 1 »). Après le chargement, le jeu réécrit maintenant ces noms dans la langue dans laquelle vous jouez."
+ },
+ "b96de3ba779e": {
+  "en": "Players you bought no longer reappear at their old cup club (World 2026-27; reported on the bug form)",
+  "t": "Les joueurs que vous avez achetés ne réapparaissent plus dans leur ancien club de coupe (Monde 2026-27 ; signalé sur le formulaire de bugs)"
+ },
+ "4d0e594f8bd6": {
+  "en": "players you bought no longer reappear at their old cup club after loading a career: a player bought from a club that plays a continental cup (for example Villarreal) came back to that club's list after loading, and you could buy him a second time, while the player who had taken his place was lost. Now the club keeps the player who replaced him, after every load, also in careers saved with an earlier version.",
+  "t": "les joueurs que vous avez achetés ne réapparaissent plus dans leur ancien club de coupe après le chargement d'une carrière : un joueur acheté à un club qui joue une coupe continentale (par exemple Villarreal) revenait dans la liste de ce club après le chargement, et vous pouviez l'acheter une deuxième fois, alors que le joueur qui avait pris sa place était perdu. Maintenant le club garde le joueur qui l'a remplacé, après chaque chargement, aussi dans les carrières sauvegardées avec une version précédente."
+ },
+ "f7b5032f17f9": {
+  "en": "Careers from 4.2: at the first load in 4.3, the changes your transfers made to CPU clubs' squads are carried over to the 4.3 squads, so no club lists the same player twice. If the player a replacement stood in for has left that club in 4.3, the club keeps its 4.3 player. The CPU transfer market stays off in these careers, as before.",
+  "t": "Carrières de la 4.2 : au premier chargement en 4.3, les changements que vos transferts ont faits aux effectifs des clubs de l'ordinateur sont reportés sur les effectifs de la 4.3, donc aucun club ne liste le même joueur deux fois. Si le joueur qu'un remplaçant avait remplacé a quitté ce club en 4.3, le club garde son joueur de la 4.3. Le marché des transferts de l'ordinateur reste désactivé dans ces carrières, comme avant."
+ },
+ "07e6b2eaf8d7": {
+  "en": "Friendly goals no longer count as league goals (reported by Jacopo, Gianmarco and Pietro)",
+  "t": "Les buts des matchs amicaux ne comptent plus comme buts de championnat (signalé par Jacopo, Gianmarco et Pietro)"
+ },
+ "07033acc1bf9": {
+  "en": "the goals of the preseason friendlies were added to the league's top scorers, so the opponents' players could show up in your league's scorer list. Friendlies now count in no scorer list, as in the original game.",
+  "t": "les buts des matchs amicaux de préparation étaient ajoutés aux meilleurs buteurs du championnat, donc les joueurs des adversaires pouvaient apparaître dans la liste des buteurs de votre championnat. Maintenant les matchs amicaux ne comptent dans aucune liste de buteurs, comme dans le jeu original."
+ },
+ "2f97d4d8b1a0": {
+  "en": "The New Zealand National League final: a clearer name (reported by Enzo)",
+  "t": "La finale de la National League de Nouvelle-Zélande : un nom plus clair (signalé par Enzo)"
+ },
+ "ee635cb0aa16": {
+  "en": "on the fixture list the final of New Zealand's National League read \"NL CHAMPIONS.\", easy to take for the OFC Champions League. It now reads NATIONAL LGE.",
+  "t": "dans la liste des rencontres, la finale de la National League de Nouvelle-Zélande s'affichait « NL CHAMPIONS. », facile à prendre pour la Ligue des champions de l'OFC. Elle s'affiche maintenant NATIONAL LGE."
+ },
+ "39a2354af34d": {
+  "en": "MANAGEMENT RECORD: TO BE PLAYED for a cup you have not entered yet (reported by Enzo)",
+  "t": "MANAGEMENT RECORD : TO BE PLAYED pour une coupe où vous n'êtes pas encore entré (signalé par Enzo)"
+ },
+ "4ede62398b4f": {
+  "en": "a club that skips the first round of a cup (a bye, such as AUCKLAND CITY in the Chatham Cup) was shown in the record as knocked out in round 1 before playing a match. It now reads TO BE PLAYED until its first match; after it, the record is the usual one (still in, or the round where it went out). A club with a first-round bye beaten later now shows the right round: knocked out in its first match, it read \"KNOCKED OUT IN ROUND 1\"; now it shows the round it really went out in (ROUND 2, or the quarter-final when the cup is down to its last 8). In a cup with byes, a club knocked out in round 1 now always has its cup line in the record: in 4.2 some of them (such as PETONE in the Chatham Cup) had none.",
+  "t": "un club qui saute le premier tour d'une coupe (un exempt, comme AUCKLAND CITY dans la Chatham Cup) était montré dans le palmarès comme éliminé au tour 1 avant d'avoir joué un match. Il affiche maintenant TO BE PLAYED jusqu'à son premier match ; après, le palmarès est l'habituel (toujours en course, ou le tour où il est sorti). Un club exempt au premier tour et battu plus tard affiche maintenant le bon tour : éliminé dans son premier match, il affichait « KNOCKED OUT IN ROUND 1 » ; maintenant il montre le tour où il est vraiment sorti (ROUND 2, ou les quarts de finale quand la coupe est à ses 8 derniers). Dans une coupe avec des exempts, un club éliminé au tour 1 a maintenant toujours sa ligne de coupe dans le palmarès : en 4.2, certains d'entre eux (comme PETONE dans la Chatham Cup) n'en avaient pas."
+ },
+ "bfe716fdb7b6": {
+  "en": "All four preseason friendlies in VIEW COMPETITIONS (reported by Enzo)",
+  "t": "Les quatre matchs amicaux de préparation dans VIEW COMPETITIONS (signalé par Enzo)"
+ },
+ "9ca1075ead53": {
+  "en": "the friendlies entry of VIEW COMPETITIONS showed only the last friendly. It now lists the four friendlies of the season: those already played with their score, the others still to be played. A career saved with an older version shows that season's friendlies without their scores; from the next season the scores are back.",
+  "t": "l'entrée des matchs amicaux de VIEW COMPETITIONS ne montrait que le dernier match amical. Elle liste maintenant les quatre matchs amicaux de la saison : ceux déjà joués avec leur score, les autres encore à jouer. Une carrière sauvegardée avec une ancienne version montre les matchs amicaux de cette saison sans leurs scores ; dès la saison suivante, les scores reviennent."
+ },
+ "6860e550124e": {
+  "en": "New Zealand National League Championship scorers (reported by Enzo)",
+  "t": "Buteurs du New Zealand National League Championship (signalé par Enzo)"
+ },
+ "f69cb32022d8": {
+  "en": "LEADING COMPETITION GOAL SCORERS of the New Zealand NL CHAMPIONSHIP listed international cup goals (OFC, Intercontinental) of players from every loaded club, foreign ones too, instead of championship goals. It now lists only the players of the championship's clubs, with their league goals. The same applies to the Italian POULE SCUDETTO. One limit: the game has a single league goal counter, so the number also includes the season's regional league goals (NORTHERN, CENTRAL, SOUTHERN), not only the NL Championship's. The Intercontinental's top scorers list is unchanged.",
+  "t": "LEADING COMPETITION GOAL SCORERS du NL CHAMPIONSHIP de Nouvelle-Zélande listait les buts en coupes internationales (OFC, Intercontinentale) de joueurs de tous les clubs chargés, étrangers compris, au lieu des buts de championnat. Il ne liste maintenant que les joueurs des clubs du championnat, avec leurs buts en championnat. La même chose vaut pour la POULE SCUDETTO italienne. Une limite : le jeu n'a qu'un seul compteur de buts de championnat, donc le nombre comprend aussi les buts de championnat régional de la saison (NORTHERN, CENTRAL, SOUTHERN), pas seulement ceux du NL Championship. La liste des meilleurs buteurs de l'Intercontinentale ne change pas."
+ },
+ "226b5a50d94b": {
+  "en": "No trial players (career; TRANSFERS > BUY PLAYER)",
+  "t": "Pas de joueurs à l'essai (carrière ; TRANSFERS > BUY PLAYER)"
+ },
+ "d6da2111607a": {
+  "en": "the TRIAL button has a tenth value, NONE (AUCUN / KEINE in the French and German games): while it is set no player joins your club on trial; players already on trial stay or leave as before. Saved with the career; a career saved with an older version starts with ANY, as before. The README now also describes the 4.2 TRIAL and QUALITY+ buttons and the YOUTH page (six boys of your club's youth team, one signing a month, no fee), which the 4.2 notes left out.",
+  "t": "le bouton TRIAL a une dixième valeur, NONE (AUCUN dans le jeu en français, KEINE dans le jeu en allemand) : tant qu'elle est réglée, aucun joueur n'arrive à l'essai dans votre club ; les joueurs déjà à l'essai restent ou partent comme avant. Sauvegardé avec la carrière ; une carrière sauvegardée avec une ancienne version démarre avec ANY, comme avant. Le README décrit maintenant aussi les boutons TRIAL et QUALITY+ de la 4.2 et la page YOUTH (six jeunes de l'équipe de jeunes de votre club, une signature par mois, sans indemnité), que les notes de la 4.2 avaient oubliés."
+ },
+ "a81b8b8da526": {
+  "en": "Set-piece takers (in preparation)",
+  "t": "Tireurs des coups de pied arrêtés (en préparation)"
+ },
+ "f07213527fc8": {
+  "en": "the free-kick, penalty and corner takers you pick also apply when you only coach the team (COACH: the computer plays its matches).",
+  "t": "les tireurs de coups francs, de penalties et de corners que vous choisissez valent aussi quand vous ne faites qu'entraîner l'équipe (COACH : l'ordinateur joue ses matchs)."
+ },
+ "a230fb1bbd71": {
+  "en": "- **CHI TIRA? / WHO TAKES? in a match:** when your team has a free kick, a penalty or a corner and the ball is waiting for the kick, the bench key opens your line-up (the bench's own list, titled for example \"CORNER: WHO TAKES?\"). Pick a player with up / down and FIRE: he walks to the ball and takes this kick; the next one goes back to your takers list. FIRE on the title opens the normal bench (substitutions, formation); left / right, the bench key again or ESC close the list without changes. The game stands still while it is open. It works only with TAKERS set to CHOSEN, and only for your own team's kicks.",
+  "t": "- **CHI TIRA? / WHO TAKES? dans un match :** quand votre équipe a un coup franc, un penalty ou un corner et que le ballon attend d'être tiré, la touche du banc ouvre votre composition (la propre liste du banc, titrée par exemple « CORNER: WHO TAKES? »). Choisissez un joueur avec haut / bas et FIRE : il va au ballon et tire ce coup ; le suivant revient à votre liste de tireurs. FIRE sur le titre ouvre le banc normal (remplacements, formation) ; gauche / droite, la touche du banc de nouveau ou ESC ferment la liste sans changement. Le jeu est à l'arrêt tant qu'elle est ouverte. Cela ne marche qu'avec TAKERS réglé sur CHOSEN, et seulement pour les coups de votre propre équipe."
+ },
+ "c3cd29cc1b37": {
+  "en": "- **In the set-piece practices:** you choose the taker the same way when the ball is placed; he keeps taking the next attempts. Your saved takers list does not change.",
+  "t": "- **Dans les entraînements aux coups de pied arrêtés :** vous choisissez le tireur de la même façon quand le ballon est posé ; il garde les essais suivants. Votre liste de tireurs sauvegardée ne change pas."
+ },
+ "fc6d4edb01ba": {
+  "en": "- **The goalkeeper can't be chosen as a taker** (neither on the TAKERS page nor in the list).",
+  "t": "- **Le gardien ne peut pas être choisi comme tireur** (ni sur la page TAKERS ni dans la liste)."
+ },
+ "dad385578fb7": {
+  "en": "Oceania, Asian and CONCACAF champions in their own cup again (thanks to Enzo)",
+  "t": "Les champions d'Océanie, d'Asie et de la CONCACAF de nouveau dans leur propre coupe (merci à Enzo)"
+ },
+ "92a604c7a1e1": {
+  "en": "The holders of the Oceania / Asian / CONCACAF champions cup (OFC Champions League, AFC Champions League Elite, CONCACAF Champions Cup) no longer skip it the season after playing the Intercontinental Cup. Before, the winner played only the Intercontinental the next season and lost its league place in its own cup, so a club that kept winning could play that cup only every other season; now it plays both, when its league position qualifies it. Your club and the computer's clubs alike. Holders of the Libertadores, the Sudamericana and the African cups: unchanged. Careers in progress: from the next season end.",
+  "t": "Les tenants de la coupe des champions d'Océanie / d'Asie / de la CONCACAF (OFC Champions League, AFC Champions League Elite, CONCACAF Champions Cup) ne la sautent plus la saison qui suit la Coupe intercontinentale. Avant, le vainqueur ne jouait que l'Intercontinentale la saison suivante et perdait sa place de championnat dans sa propre coupe, donc un club qui continuait de gagner ne pouvait jouer cette coupe qu'une saison sur deux ; maintenant il joue les deux, quand sa place en championnat l'y qualifie. Votre club comme ceux de l'ordinateur. Tenants de la Libertadores, de la Sudamericana et des coupes africaines : inchangé. Carrières en cours : à partir de la prochaine fin de saison."
+ },
+ "fde5fe638d3c": {
+  "en": "A continental final you play now always counts (reported by Enzo)",
+  "t": "Une finale continentale que vous jouez compte maintenant toujours (signalé par Enzo)"
+ },
+ "ef4c3a4fee35": {
+  "en": "When your club played a continental final and a cup of its own country started right after it (for example AUCKLAND CITY: the OFC Champions League final, then the New Zealand National League Championship), the final could be forgotten. A final you play now always counts: a LOST final no longer hands the title to your club, and the real winner is the holder next season (it plays the Intercontinental Cup and keeps its place in the cup). A won final makes your club the holder, as before. Careers in progress: from the next continental final you play (a season already over keeps what it recorded).",
+  "t": "Quand votre club jouait une finale continentale et qu'une coupe de son propre pays commençait juste après (par exemple AUCKLAND CITY : la finale de l'OFC Champions League, puis le New Zealand National League Championship), la finale pouvait être oubliée. Une finale que vous jouez compte maintenant toujours : une finale PERDUE ne donne plus le titre à votre club, et le vrai vainqueur est le tenant la saison suivante (il joue la Coupe intercontinentale et garde sa place dans la coupe). Une finale gagnée fait de votre club le tenant, comme avant. Carrières en cours : à partir de la prochaine finale continentale que vous jouez (une saison déjà terminée garde ce qu'elle avait enregistré)."
+ },
+ "8552d69a5eeb": {
+  "en": "MANAGEMENT RECORD: each continental cup keeps its own result (reported by Enzo)",
+  "t": "MANAGEMENT RECORD : chaque coupe continentale garde son propre résultat (signalé par Enzo)"
+ },
+ "17bf3a9e7691": {
+  "en": "When a cup of your club's own country took the continental cup's place in the season (AUCKLAND CITY: the OFC Champions League final, then the New Zealand National League Championship), the record's line for the continental cup showed the result of the cup that came after it: a won final could read as lost, a lost final as WINNERS. The line now keeps the continental cup's own result (WINNERS, FINALIST, or the round your club went out in), at the season end and whenever you open MANAGEMENT RECORD, after a load too. The New Zealand Championship has a line of its own only when your club wins it; otherwise the record does not show it. Careers in progress: from the next continental cup that hands its place over in the season.",
+  "t": "Quand une coupe du propre pays de votre club prenait la place de la coupe continentale dans la saison (AUCKLAND CITY : la finale de l'OFC Champions League, puis le New Zealand National League Championship), la ligne du palmarès pour la coupe continentale montrait le résultat de la coupe qui venait après : une finale gagnée pouvait s'afficher comme perdue, une finale perdue comme WINNERS. La ligne garde maintenant le propre résultat de la coupe continentale (WINNERS, FINALIST, ou le tour où votre club est sorti), à la fin de la saison et chaque fois que vous ouvrez MANAGEMENT RECORD, après un chargement aussi. Le championnat de Nouvelle-Zélande n'a une ligne à lui que lorsque votre club le gagne ; sinon le palmarès ne le montre pas. Carrières en cours : à partir de la prochaine coupe continentale qui cède sa place dans la saison."
+ },
+ "23718f79ce42": {
+  "en": "ROLES: a full back on his own wing (asked by Marco)",
+  "t": "APTITUDES PAR POSTE : un arrière sur son propre côté (demandé par Marco)"
+ },
+ "ef109924eba8": {
+  "en": "With ROLES YES a right back fielded as right winger, or a left back as left winger, loses exactly half of the skills he would lose out of position (on the other wing, in the middle or up front he loses as before); you can already see it in the player's price on the squad screen. Prices move in whole steps: the screen shows the nearest step, the match uses the exact value. It works the same on the right and on the left and for both teams, with edited tactics too (when the wing has its mirror slot on the other side).",
+  "t": "Avec APTITUDES PAR POSTE sur ACTIVE, un arrière droit aligné ailier droit, ou un arrière gauche ailier gauche, perd exactement la moitié des compétences qu'il perdrait hors de son poste (sur l'autre aile, au milieu ou devant, il perd comme avant) ; vous le voyez déjà dans le prix du joueur sur l'écran d'effectif. Les prix bougent par paliers entiers : l'écran montre le palier le plus proche, le match utilise la valeur exacte. Cela marche de la même façon à droite et à gauche et pour les deux équipes, avec des tactiques modifiées aussi (quand l'aile a sa place miroir de l'autre côté)."
+ },
+ "f7cd7f82ea55": {
+  "en": "A CPU club that buys your player drops a reserve, not a starter (asked by Marco)",
+  "t": "Un club de l'ordinateur qui achète votre joueur écarte un remplaçant, pas un titulaire (demandé par Marco)"
+ },
+ "7e81b8b4079c": {
+  "en": "When a CPU club buys one of your players, the player it loses to make room is now its least valuable reserve (the bench of its line-up), never a starter. Before, the player taken out could be one of the club's first eleven, and your player took his shirt. A club's reserve goalkeeper stays unless your player is a goalkeeper or the club has three. With the CPU market on, the buyer's squad keeps the change after saving and loading, in the club's league squad and in its cup squad.",
+  "t": "Quand un club de l'ordinateur achète l'un de vos joueurs, le joueur qu'il perd pour faire de la place est maintenant son remplaçant le moins précieux (le banc de sa composition), jamais un titulaire. Avant, le joueur écarté pouvait être l'un des onze premiers du club, et votre joueur prenait son maillot. Le gardien remplaçant d'un club reste, sauf si votre joueur est gardien ou si le club en a trois. Avec le marché de l'ordinateur activé, l'effectif de l'acheteur garde le changement après la sauvegarde et le chargement, dans l'effectif du club en championnat et dans son effectif de coupe."
+ },
+ "7ca0a4f7d6ac": {
+  "en": "Shirt 16 for new players (reported by David)",
+  "t": "Maillot 16 pour les nouveaux joueurs (signalé par David)"
+ },
+ "fb966a90faa5": {
+  "en": "Young players on trial, and the reserves that fill a squad, no longer all get shirt 16: they get the lowest free number. A player you buy into a team whose shirt numbers were set with an external editor no longer takes a number another player of your squad already has: he keeps his own if it is free, otherwise he gets the lowest free one.",
+  "t": "Les jeunes joueurs à l'essai, et les remplaçants qui complètent un effectif, ne reçoivent plus tous le maillot 16 : ils reçoivent le plus petit numéro libre. Un joueur que vous achetez dans une équipe dont les numéros de maillot ont été réglés avec un éditeur externe ne prend plus un numéro qu'un autre joueur de votre effectif a déjà : il garde le sien s'il est libre, sinon il reçoit le plus petit numéro libre."
+ },
+ "8732fde8761d": {
+  "en": "Contrasts",
+  "t": "Contrastes"
+ },
+ "5f30abdf2cb1": {
+  "en": "the 4.2 notes said that CPU defenders tackling more often would come in 4.3. That promise is withdrawn: the defenders keep pressing as in 4.2.",
+  "t": "les notes de la 4.2 disaient que des défenseurs de l'ordinateur qui tacleraient plus souvent viendraient en 4.3. Cette promesse est retirée : les défenseurs continuent de presser comme en 4.2."
+ },
+ "4e0e6913c08b": {
+  "en": "Diving headers as in the original game (Marco's report)",
+  "t": "Têtes plongeantes comme dans le jeu original (signalé par Marco)"
+ },
+ "48336e1099a3": {
+  "en": "A diving header (the header with the stick held to the side, or with no direction) flies as in the original game again, whatever SET PIECES and ROLES say. In 4.2 SET PIECES REALISTIC / ARCADE, and ROLES YES in the opponents' penalty area, flattened it like the other headers; they now change only the ordinary jumping header.",
+  "t": "Une tête plongeante (la tête avec le stick tenu sur le côté, ou sans direction) part de nouveau comme dans le jeu original, quoi que disent COUPS DE PIED ARRETES et APTITUDES PAR POSTE. En 4.2, COUPS DE PIED ARRETES REALISTES / ARCADE, et APTITUDES PAR POSTE ACTIVE dans la surface de l'adversaire, l'aplatissaient comme les autres têtes ; ils ne changent plus que la tête sautée ordinaire."
+ },
+ "8fd2fc5d7c4a": {
+  "en": "Headers down with a double tap (OPTIONS -> GAMEPLAY CUSTOM)",
+  "t": "Têtes vers le bas avec un double appui (OPTIONS -> GAMEPLAY PERSONNALISE)"
+ },
+ "5bc1cea9d98b": {
+  "en": "A new row on the second GAMEPLAY CUSTOM page, HEADERS: NORMAL (as before, the default) or DOUBLE TAP. With DOUBLE TAP, press FIRE twice quickly as the high ball arrives (the first press a moment before the ball is close) to head it down: the jumping header goes down when you meet the ball in the opponents' penalty area, as a good header placer's does. The two presses must come within about a quarter of a second; one press = as before. It works with ROLES on or off, and in training games too. It is for the teams you control (not the computer's; with two players, each player's own two presses count for his own team) and for the ordinary jumping header only: the diving header (stick to the side, or no direction) and the lob (stick back) stay as they are. SWOS++ and GAMEPLAY ORIGINAL keep the original game.",
+  "t": "Une nouvelle ligne sur la deuxième page de GAMEPLAY PERSONNALISE, HEADERS : NORMAL (comme avant, la valeur par défaut) ou DOUBLE TAP. Avec DOUBLE TAP, appuyez deux fois vite sur FIRE quand le ballon haut arrive (le premier appui un instant avant que le ballon soit proche) pour le jouer vers le bas : la tête sautée part vers le bas quand vous rencontrez le ballon dans la surface de l'adversaire, comme celle d'un bon placeur de tête. Les deux appuis doivent venir à environ un quart de seconde l'un de l'autre ; un seul appui = comme avant. Cela marche avec APTITUDES PAR POSTE activé ou non, et dans les matchs d'entraînement aussi. C'est pour les équipes que vous contrôlez (pas celles de l'ordinateur ; à deux joueurs, les deux appuis de chaque joueur comptent pour sa propre équipe) et pour la tête sautée ordinaire seulement : la tête plongeante (stick sur le côté, ou sans direction) et le lob (stick en arrière) restent comme ils sont. SWOS++ et GAMEPLAY ORIGINAL gardent le jeu original."
+ },
+ "2af280fca6e9": {
+  "en": "Your options are remembered (asked by Alessio)",
+  "t": "Vos options sont mémorisées (demandé par Alessio)"
+ },
+ "491a62e5a223": {
+  "en": "The choices in OPTIONS and on the GAMEPLAY CUSTOM pages (DIFFICULTY, DRIBBLING and every value of CUSTOM DRIBBLING, SET PIECES, CPU RED CARDS, CPU INJURIES, GOALKEEPER INJURIES, GAMEPLAY ORIGINAL / CUSTOM, ROLES, KEEPERS, HEADERS, OPPONENT STYLE) are kept when you quit the game: the next time you start it they are as you left them. The game keeps them in a small file, MODOPT.DAT, in the game folder, written when you change an option. Loading a career still uses the options saved with that career, as before, except the values of CUSTOM DRIBBLING, which a career does not save: those stay the ones you set last. Without MODOPT.DAT, or with a damaged one, the game starts with its usual options (delete the file to go back to them). With SWOS++ the file is kept, but the game plays as the original, as before.",
+  "t": "Les choix dans OPTIONS et sur les pages GAMEPLAY PERSONNALISE (DIFFICULTE, DRIBBLE et chaque valeur de CUSTOM DRIBBLING, COUPS DE PIED ARRETES, CPU RED CARDS, CPU INJURIES, GOALKEEPER INJURIES, GAMEPLAY ORIGINAL / CUSTOM, APTITUDES PAR POSTE, KEEPERS, HEADERS, OPPONENT STYLE) sont conservés quand vous quittez le jeu : la prochaine fois que vous le lancez, ils sont comme vous les avez laissés. Le jeu les garde dans un petit fichier, MODOPT.DAT, dans le dossier du jeu, écrit quand vous changez une option. Charger une carrière utilise toujours les options sauvegardées avec cette carrière, comme avant, sauf les valeurs de CUSTOM DRIBBLING, qu'une carrière ne sauvegarde pas : celles-là restent les dernières que vous avez réglées. Sans MODOPT.DAT, ou avec un fichier endommagé, le jeu démarre avec ses options habituelles (supprimez le fichier pour y revenir). Avec SWOS++ le fichier est conservé, mais le jeu se joue comme l'original, comme avant."
+ },
+ "297155c2a645": {
+  "en": "Custom gameplay settings survive closing and reopening the game (reported by David)",
+  "t": "Les réglages de gameplay personnalisés survivent à la fermeture et à la réouverture du jeu (signalé par David)"
+ },
+ "75be54d5e4cf": {
+  "en": "Custom gameplay settings are kept after closing and reloading the game (thanks David). This is the MODOPT.DAT fix: the values of the GAMEPLAY CUSTOM pages, CUSTOM DRIBBLING included, keep their effect after you restart the game.",
+  "t": "Les réglages de gameplay personnalisés sont conservés après la fermeture et le rechargement du jeu (merci David). C'est la correction de MODOPT.DAT : les valeurs des pages GAMEPLAY PERSONNALISE, CUSTOM DRIBBLING compris, gardent leur effet après le redémarrage du jeu."
+ },
+ "ef5c32c54962": {
+  "en": "Serie D: the play-off / play-out after a last-day tie-break is played",
+  "t": "Serie D : le barrage de montée / de maintien après un départage le dernier jour est joué"
+ },
+ "6d9e895328bd": {
+  "en": "Serie D: after a tie-break play-off on the last day, your club now plays the following play-off / play-out, and the result counts.",
+  "t": "Serie D : après un barrage de départage le dernier jour, votre club joue maintenant le barrage de montée / de maintien suivant, et le résultat compte."
+ },
+ "55a1d14be4d5": {
+  "en": "The receiver no longer stands still (Marco's report)",
+  "t": "Le receveur ne reste plus immobile (signalé par Marco)"
+ },
+ "33c8c8520b36": {
+  "en": "In the original game a short pass along the ground that stopped before your team-mate could leave him standing still, watching the ball. Now, when the ball is clearly going to stop short of him, he goes to fetch it (the game's own run to a loose ball: the nearest man chases it). It acts with GAMEPLAY CUSTOM and for the teams you control (the computer's players already meet the ball); GAMEPLAY ORIGINAL and SWOS++ keep the original game.",
+  "t": "Dans le jeu original, une passe courte au sol qui s'arrêtait avant d'arriver à votre coéquipier le laissait immobile, à regarder le ballon. Maintenant, quand le ballon va clairement s'arrêter avant lui, il va le chercher (la propre course du jeu vers un ballon libre : l'homme le plus proche le poursuit). Cela agit avec GAMEPLAY CUSTOM et pour les équipes que vous contrôlez (les joueurs de l'ordinateur vont déjà au-devant du ballon) ; GAMEPLAY ORIGINAL et SWOS++ gardent le jeu original."
+ },
+ "718e5d8be440": {
+  "en": "\"+N\" next to the last reserve",
+  "t": "« +N » à côté du dernier remplaçant"
+ },
+ "c5b2f9e819d8": {
+  "en": "When a club has more players than fit on the squad screen, a yellow \"+N\" (for example \"+9\") shows next to the last reserve: N more players are in the squad (it is not a graphics glitch). Press FIRE on that row to scroll through them. (This has been in the game since 4.2; it was missing from the notes.)",
+  "t": "Quand un club a plus de joueurs qu'il n'en tient sur l'écran d'effectif, un « +N » jaune (par exemple « +9 ») s'affiche à côté du dernier remplaçant : N joueurs de plus sont dans l'effectif (ce n'est pas un défaut d'affichage). Appuyez sur FIRE sur cette ligne pour les faire défiler. (C'est dans le jeu depuis la 4.2 ; cela manquait dans les notes.)"
+ },
+ "08239d1b4dc2": {
+  "en": "Real transfer windows for every country",
+  "t": "De vraies périodes de transferts pour chaque pays"
+ },
+ "eaa3a49d6b1d": {
+  "en": "Real 2026-27 transfer window dates for every country (Kosovo's summer window provisional).",
+  "t": "De vraies dates de périodes de transferts 2026-27 pour chaque pays (période d'été du Kosovo provisoire)."
+ },
+ "ec4ff4a25d3e": {
+  "en": "The real eleven in the historic seasons and the World Cup 1934",
+  "t": "Le vrai onze dans les saisons historiques et la Coupe du monde 1934"
+ },
+ "fca2fad8a338": {
+  "en": "in CLASSIC SEASONS (Italy 1947-48, DDR 1988-89) and in the World Cup 1934 the teams start with their real eleven of the time: Italy 1947-48 and DDR 1988-89 field the players with the most league appearances of that season (Valentino Mazzola now starts for Torino), the World Cup 1934 the line-up of each nation's first match whose eleven are all in the game's squad. Each Italy 1947-48 and DDR 1988-89 eleven still fills its tactic's roles: when the most-used players leave a role short (too few defenders, midfielders or forwards), the most-used player of that role takes the place of the least-used one of a crowded role. World Cup 1934 teams line up as in a real match of the tournament, even where that eleven leaves a role short (USA one midfielder, Spain one forward). The teams are as strong as before, because a player who comes into the eleven takes over the skills of the one who leaves it; only in DDR 1988-89 Lok Leipzig and Stahl Brandenburg are a little weaker, because the players who played most that season (Halata at Lok, Gumtz and Jeske at Brandenburg, ahead of Steffen Freund) keep their own real ratings, which are lower. Where the sources of the time name a team's system, its tactic follows it: the WM (\"sistema\") of Torino and Internazionale plays 3-4-3, Triestina's \"mezzo sistema\" and Salernitana's \"Vianema\" play SWEEP, and the 1934 nations (Italy's \"metodo\", the others' 2-3-5) play 3-4-3, as SWOS has no tactic with two defenders. The other teams keep their tactic, and Juventus and Internazionale keep their eleven (their 1947-48 appearances are incomplete). Shirt numbers follow the new eleven, as teams wore them then: the goalkeeper has 1 and the others 2 to 11 in the order of their positions, from the back to the front.",
+  "t": "dans CLASSIC SEASONS (Italie 1947-48, RDA 1988-89) et dans la Coupe du monde 1934, les équipes démarrent avec leur vrai onze de l'époque : l'Italie 1947-48 et la RDA 1988-89 alignent les joueurs qui ont le plus de matchs de championnat cette saison-là (Valentino Mazzola débute maintenant pour le Torino), la Coupe du monde 1934 la composition du premier match de chaque nation dont le onze est entièrement dans l'effectif du jeu. Chaque onze Italie 1947-48 et RDA 1988-89 remplit toujours les postes de sa tactique : quand les joueurs les plus utilisés laissent un poste à court (trop peu de défenseurs, de milieux ou d'attaquants), le joueur le plus utilisé de ce poste prend la place du moins utilisé d'un poste surchargé. Les équipes de la Coupe du monde 1934 s'alignent comme dans un vrai match du tournoi, même quand ce onze laisse un poste à court (USA un milieu, Espagne un attaquant). Les équipes sont aussi fortes qu'avant, parce qu'un joueur qui entre dans le onze reprend les compétences de celui qui en sort ; seuls, en RDA 1988-89, Lok Leipzig et Stahl Brandenburg sont un peu plus faibles, parce que les joueurs qui ont le plus joué cette saison-là (Halata à Lok, Gumtz et Jeske à Brandenburg, devant Steffen Freund) gardent leurs propres notes réelles, plus basses. Quand les sources de l'époque nomment le système d'une équipe, sa tactique le suit : le WM (« sistema ») du Torino et de l'Internazionale joue en 3-4-3, le « mezzo sistema » de la Triestina et le « Vianema » de la Salernitana jouent SWEEP, et les nations de 1934 (le « metodo » de l'Italie, le 2-3-5 des autres) jouent en 3-4-3, car SWOS n'a pas de tactique à deux défenseurs. Les autres équipes gardent leur tactique, et la Juventus et l'Internazionale gardent leur onze (leurs présences de 1947-48 sont incomplètes). Les numéros de maillot suivent le nouveau onze, comme les équipes les portaient alors : le gardien a le 1 et les autres du 2 au 11 dans l'ordre de leurs postes, de l'arrière vers l'avant."
+ },
+ "4fb13c749fb0": {
+  "en": "Real line-ups in the big leagues",
+  "t": "De vraies compositions dans les grands championnats"
+ },
+ "6aa246c0ffe0": {
+  "en": "World 2026-27 teams line up as in the current season's real matches: besides Serie A and Serie B, the clubs of the first divisions of England, Spain, Germany, France, Portugal and the Netherlands now start with the players who have started most in each role in this season's league matches, on the formation they have used most, with the bench by call-ups and minutes.",
+  "t": "Les équipes du Monde 2026-27 s'alignent comme dans les vrais matchs de la saison en cours : outre la Serie A et la Serie B, les clubs des premières divisions d'Angleterre, d'Espagne, d'Allemagne, de France, du Portugal et des Pays-Bas démarrent maintenant avec les joueurs qui ont débuté le plus souvent à chaque poste dans les matchs de championnat de cette saison, sur la formation qu'ils ont le plus utilisée, avec le banc selon les convocations et les minutes."
+ },
+ "c898b4d9603e": {
+  "en": "Starting line-ups in their real roles",
+  "t": "Compositions de départ à leurs vrais postes"
+ },
+ "32c7e0968ce1": {
+  "en": "Some clubs' starting line-ups now put their players in their real roles.",
+  "t": "Les compositions de départ de certains clubs mettent maintenant leurs joueurs à leurs vrais postes."
+ },
+ "4b70d7d76cdf": {
+  "en": "Serie C groups (World 2026-27)",
+  "t": "Groupes de Serie C (Monde 2026-27)"
+ },
+ "1a9a3594b3a1": {
+  "en": "The groups of Serie C are redrawn every summer again, also in careers that had several second teams (Juventus Next Gen, Milan Futuro, Inter U23...) in the same group: when the rules cannot all be kept, the game drops first 'not in the group of last season' (never two second teams in one group stays) and, with more second teams than groups, puts one in each group and places the others by geography; it no longer leaves the groups as they were.",
+  "t": "Les groupes de la Serie C sont de nouveau retirés chaque été, aussi dans les carrières qui avaient plusieurs équipes réserves (Juventus Next Gen, Milan Futuro, Inter U23...) dans le même groupe : quand toutes les règles ne peuvent pas être respectées, le jeu abandonne d'abord « pas dans le groupe de la saison dernière » (jamais deux équipes réserves dans un même groupe reste) et, avec plus d'équipes réserves que de groupes, en met une dans chaque groupe et place les autres selon la géographie ; il ne laisse plus les groupes tels qu'ils étaient."
+ },
+ "9bf0d27a507a": {
+  "en": "Bench goalkeepers (World 2026-27)",
+  "t": "Gardiens remplaçants (Monde 2026-27)"
+ },
+ "6a86aea52bf8": {
+  "en": "The bench goalkeeper is the one with the most minutes played (Serie A and Serie B) and, in the other leagues, a goalkeeper from the extras who is worth at least twice the bench keeper takes his place in the squad of 16, so a real second keeper is no longer left among the extras with a very low price (for example Svilar at Roma).",
+  "t": "Le gardien remplaçant est celui qui a le plus de minutes jouées (Serie A et Serie B) et, dans les autres championnats, un gardien parmi les réservistes qui vaut au moins deux fois le gardien du banc prend sa place dans l'effectif de 16, donc un vrai deuxième gardien n'est plus laissé parmi les réservistes avec un prix très bas (par exemple Svilar à la Roma)."
+ },
+ "844984bdc26e": {
+  "en": "Player skills revised (World 2026-27)",
+  "t": "Compétences des joueurs révisées (Monde 2026-27)"
+ },
+ "ab6db6f57bdd": {
+  "en": "the skills of the players of England, Spain, France, Germany, Italy, the Netherlands and Portugal were revised with data from Football Manager 27 (a derived value, never copied: the total strength of a player stays the same, only how it is split between the skills changes). Coverage is complete for the top divisions of England, Spain, Italy, Germany and France; in Portugal and the Netherlands only part of the players are in the data (about two thirds and a half of the top flights), and in the lower divisions (above all Serie C and Serie D) most are missing: these players keep their old skills.",
+  "t": "les compétences des joueurs d'Angleterre, d'Espagne, de France, d'Allemagne, d'Italie, des Pays-Bas et du Portugal ont été révisées avec des données de Football Manager 27 (une valeur dérivée, jamais copiée : la force totale d'un joueur reste la même, seule change la façon dont elle se répartit entre les compétences). La couverture est complète pour les premières divisions d'Angleterre, d'Espagne, d'Italie, d'Allemagne et de France ; au Portugal et aux Pays-Bas, seule une partie des joueurs figure dans les données (environ les deux tiers et la moitié des premières divisions), et dans les divisions inférieures (surtout la Serie C et la Serie D) la plupart manquent : ces joueurs gardent leurs anciennes compétences."
+ },
+ "e46d9dbc63b7": {
+  "en": "Shirt numbers (World 2026-27)",
+  "t": "Numéros de maillot (Monde 2026-27)"
+ },
+ "43d198c8ce08": {
+  "en": "Shirt numbers: an outfield player whose real number was not known no longer takes the 1 of his club's goalkeeper (338 clubs had one such player, reported by Playaveli); he gets the first free number from 12 up, and two players of a club never share a number.",
+  "t": "Numéros de maillot : un joueur de champ dont le vrai numéro n'était pas connu ne prend plus le 1 du gardien de son club (338 clubs avaient un tel joueur, signalé par Playaveli) ; il reçoit le premier numéro libre à partir de 12, et deux joueurs d'un club ne partagent jamais un numéro."
+ },
+ "c26b0311b50b": {
+  "en": "Foreign transfer list (World 2026-27)",
+  "t": "Liste de transferts à l'étranger (Monde 2026-27)"
+ },
+ "1794cc80267e": {
+  "en": "Foreign transfer list (World 2026-27): the players you can sign from abroad at the start of a career now also come from the top leagues of the countries that are not in the world (for example Uzbekistan, Thailand, Indonesia, Vietnam, Iraq, Nigeria, Senegal), at their real values, and the pool clubs no longer have two players with the same shirt number. The list still has no stars, as in no other part of this world: the real stars already play in the clubs of the world, so the foreign players left are the second-tier and far-away ones.",
+  "t": "Liste de transferts à l'étranger (Monde 2026-27) : les joueurs que vous pouvez recruter à l'étranger au début d'une carrière viennent maintenant aussi des meilleurs championnats des pays qui ne sont pas dans le monde (par exemple l'Ouzbékistan, la Thaïlande, l'Indonésie, le Vietnam, l'Irak, le Nigeria, le Sénégal), à leurs vraies valeurs, et les clubs de réserve n'ont plus deux joueurs avec le même numéro de maillot. La liste n'a toujours pas de stars, comme aucune autre partie de ce monde : les vraies stars jouent déjà dans les clubs du monde, donc les joueurs étrangers restants sont ceux de second plan et lointains."
+ },
+ "7dff7c0ef9cd": {
+  "en": "153 clubs, mostly Serie D (for example Ischia, reported by Francesco Pergola), had no stadium name on the versus screen because their team-file position had changed since the list was made; the list now follows the current team files, so every club with a known ground shows it (2016 clubs). Stadium names added for 9 more Serie D clubs.",
+  "t": "153 clubs, surtout de Serie D (par exemple Ischia, signalé par Francesco Pergola), n'avaient pas de nom de stade sur l'écran de confrontation parce que leur position dans le fichier d'équipes avait changé depuis la création de la liste ; la liste suit maintenant les fichiers d'équipes actuels, donc chaque club avec un stade connu l'affiche (2016 clubs). Noms de stades ajoutés pour 9 autres clubs de Serie D."
+ },
+ "4e90430537b2": {
+  "en": "1996-97: the Intercontinental Cup and the UEFA Super Cup",
+  "t": "1996-97 : la Coupe intercontinentale et la Supercoupe de l'UEFA"
+ },
+ "de7395f392d8": {
+  "en": "the Intercontinental Cup is no longer lost when you also play the UEFA Super Cup: the Super Cup is played after it, in the first free week (as in reality: Intercontinental 26 November 1996, Super Cup 15 January and 5 February 1997). And it is no longer skipped after loading a save made between the end of the season and the first week of the next one.",
+  "t": "la Coupe intercontinentale n'est plus perdue quand vous jouez aussi la Supercoupe de l'UEFA : la Supercoupe se joue après elle, la première semaine libre (comme dans la réalité : Intercontinentale le 26 novembre 1996, Supercoupe les 15 janvier et 5 février 1997). Et elle n'est plus sautée après le chargement d'une sauvegarde faite entre la fin de la saison et la première semaine de la suivante."
+ },
+ "5417ffc32eb7": {
+  "en": "Goalkeeper kit set by hand (reported by David)",
+  "t": "Maillot du gardien réglé à la main (signalé par David)"
+ },
+ "c557d7c6e85d": {
+  "en": "A keeper kit chosen in SELECT KITS (this match or always) is now worn whatever the referee wears; before, a colour that clashed with the referee's shirt (for example a maroon keeper with the black referee, in a match against a yellow team) was dropped for the automatic colour. It still falls back to the automatic colour for that match only when it clashes with the other team's shirt or is the other keeper's colour; the kit you set stays stored. The automatic choice is unchanged and still avoids the referee.",
+  "t": "Un maillot de gardien choisi dans SELECT KITS (ce match ou toujours) est maintenant porté quelle que soit la tenue de l'arbitre ; avant, une couleur qui jurait avec le maillot de l'arbitre (par exemple un gardien bordeaux avec l'arbitre en noir, dans un match contre une équipe en jaune) était écartée au profit de la couleur automatique. Il retombe toujours sur la couleur automatique pour ce match seulement quand il jure avec le maillot de l'autre équipe ou est la couleur de l'autre gardien ; le maillot que vous avez réglé reste mémorisé. Le choix automatique ne change pas et évite toujours l'arbitre."
+ },
+ "f829f8d2eb03": {
+  "en": "SELECT KITS remembers ALWAYS (reported by Francesco)",
+  "t": "SELECT KITS se souvient de ALWAYS (signalé par Francesco)"
+ },
+ "9a0842cab2cf": {
+  "en": "In a career, once you have stored a keeper kit with ALWAYS, SELECT KITS now opens on ALWAYS at every following match, also after a season end and after loading the career. Before, the switch went back to JUST THIS MATCH at every match: the stored kit was still worn, but a change you made there counted for that match only, and the next match brought the old kit back.",
+  "t": "Dans une carrière, une fois que vous avez enregistré un maillot de gardien avec ALWAYS, SELECT KITS s'ouvre maintenant sur ALWAYS à chaque match suivant, aussi après une fin de saison et après le chargement de la carrière. Avant, l'interrupteur revenait sur JUST THIS MATCH à chaque match : le maillot enregistré était toujours porté, mais un changement fait là ne comptait que pour ce match, et le match suivant ramenait l'ancien maillot."
+ },
+ "78706628788b": {
+  "en": "1984-85 world: real kits for 18 clubs",
+  "t": "Monde 1984-85 : de vrais maillots pour 18 clubs"
+ },
+ "34870e9cd9d5": {
+  "en": "The 1984-85 world: real kits for 18 clubs from their 1984-85 season (some details provisional); 325 more clubs no longer wear a random club's kit. In all, 343 clubs have new kits against 4.2.",
+  "t": "Le monde 1984-85 : de vrais maillots pour 18 clubs de leur saison 1984-85 (certains détails provisoires) ; 325 autres clubs ne portent plus le maillot d'un club tiré au hasard. En tout, 343 clubs ont de nouveaux maillots par rapport à la 4.2."
+ },
+ "32bf5c27ce44": {
+  "en": "- A World 2026-27 career save now writes a second file next to the .CAR with the same name and the extension .MKT: it holds the transfer market's data. Keep the two files together when you copy a save.",
+  "t": "- Une sauvegarde de carrière Monde 2026-27 écrit maintenant un deuxième fichier à côté du .CAR, avec le même nom et l'extension .MKT : il contient les données du marché des transferts. Gardez les deux fichiers ensemble quand vous copiez une sauvegarde."
+ },
+ "02935a12a3c9": {
+  "en": "- If the .MKT of a career is missing or does not belong to that save (for example a .CAR copied without it), the career still loads: a message says the CPU market data are missing, the computer's clubs keep their squads as they are, and the market starts again by itself at the end of the season.",
+  "t": "- Si le .MKT d'une carrière manque ou n'appartient pas à cette sauvegarde (par exemple un .CAR copié sans lui), la carrière se charge quand même : un message dit que les données du marché de l'ordinateur manquent, les clubs de l'ordinateur gardent leurs effectifs tels qu'ils sont, et le marché redémarre tout seul à la fin de la saison."
+ },
+ "72227b206c22": {
+  "en": "- Saving or loading a World 2026-27 career started with 4.3 takes a few seconds more on a real PC or a MiSTer: a line at the bottom of the screen says PLEASE WAIT: SAVING or PLEASE WAIT: LOADING meanwhile (ATTENDERE in Italian, PATIENTEZ in French, BITTE WARTEN in German).",
+  "t": "- Sauvegarder ou charger une carrière Monde 2026-27 commencée avec la 4.3 prend quelques secondes de plus sur un vrai PC ou une MiSTer : une ligne en bas de l'écran dit PLEASE WAIT: SAVING ou PLEASE WAIT: LOADING pendant ce temps (ATTENDERE en italien, PATIENTEZ en français, BITTE WARTEN en allemand)."
+ },
+ "b08f5db87a95": {
+  "en": "- Starting a new World 2026-27 career takes a few seconds too: the line says PLEASE WAIT: PREPARING MARKET (ATTENDERE: PREPARAZIONE MERCATO, PATIENTEZ: PREPARATION MERCATO, BITTE WARTEN: MARKT WIRD VORBEREITET).",
+  "t": "- Commencer une nouvelle carrière Monde 2026-27 prend aussi quelques secondes : la ligne dit PLEASE WAIT: PREPARING MARKET (ATTENDERE: PREPARAZIONE MERCATO, PATIENTEZ: PREPARATION MERCATO, BITTE WARTEN: MARKT WIRD VORBEREITET)."
+ },
+ "cb190fff9d86": {
+  "en": "- The transfer market needs at least 16 MB of memory (the DOSBox and MiSTer default). With less, the game runs with the market off (no windows, the limit of 6 + 6 as before), with no message; it starts by itself at a season end on a machine with enough memory.",
+  "t": "- Le marché des transferts demande au moins 16 Mo de mémoire (la valeur par défaut de DOSBox et de la MiSTer). Avec moins, le jeu tourne avec le marché désactivé (pas de périodes, la limite de 6 + 6 comme avant), sans message ; il démarre tout seul à une fin de saison sur une machine avec assez de mémoire."
+ },
+ "2571beca0085": {
+  "en": "- When you take a job at another club, the club you leave keeps the players you had (the ones you sold are gone).",
+  "t": "- Quand vous prenez un poste dans un autre club, le club que vous quittez garde les joueurs que vous aviez (ceux que vous avez vendus sont partis)."
+ },
+ "949b4d7c5c68": {
+  "en": "Names with a real joystick",
+  "t": "Les noms avec un vrai joystick"
+ },
+ "33c759256e69": {
+  "en": "in 4.2 the stick's directions did nothing while typing a name with a real joystick or pad (MiSTer z486 / ao486, DOSBox with a joystick): only FIRE worked. Now UP / DOWN / LEFT / RIGHT work there too, as on the keyboard arrows.",
+  "t": "en 4.2, les directions du stick ne faisaient rien quand on tapait un nom avec un vrai joystick ou une manette (MiSTer z486 / ao486, DOSBox avec un joystick) : seul FIRE marchait. Maintenant HAUT / BAS / GAUCHE / DROITE marchent là aussi, comme les flèches du clavier."
+ },
+ "b1d7fab118b4": {
+  "en": "SEASON mode: the extra cup (World 2026-27)",
+  "t": "Mode SEASON : la coupe supplémentaire (Monde 2026-27)"
+ },
+ "bd3b90030f07": {
+  "en": "In SEASON mode of the World 2026-27 the calendar and VISUAL. COMPETIZ. still list the mod's extra national cup (for example the Coppa Serie C) for every club of the country, also for a club that cannot enter it (a Serie A club). The game simulates it and it does not touch your club. Hiding it is planned for 4.3.x. (The original 1996-97 SEASON is unchanged.)",
+  "t": "Dans le mode SEASON du Monde 2026-27, le calendrier et VISUAL. COMPETIZ. listent toujours la coupe nationale supplémentaire du mod (par exemple la Coppa Serie C) pour chaque club du pays, aussi pour un club qui ne peut pas y participer (un club de Serie A). Le jeu la simule et elle ne touche pas votre club. La masquer est prévu pour la 4.3.x. (Le SEASON original 1996-97 ne change pas.)"
+ },
+ "f1853aa2504f": {
+  "en": "Shirt numbers centred in the bench list",
+  "t": "Numéros de maillot centrés dans la liste du banc"
+ },
+ "7670ea4fae6b": {
+  "en": "In the list of substitutes during a match, the shirt numbers are now centred in their column (before, a one-digit number sat right against the name). Two-digit numbers look as they did.",
+  "t": "Dans la liste des remplaçants pendant un match, les numéros de maillot sont maintenant centrés dans leur colonne (avant, un numéro à un chiffre était collé contre le nom). Les numéros à deux chiffres ont le même aspect qu'avant."
+ },
+ "a181ea3858d2": {
+  "en": "Kits that look alike (known limit)",
+  "t": "Maillots qui se ressemblent (limite connue)"
+ },
+ "2f0c49197229": {
+  "en": "The automatic kit choice accepts a pair of kits when they only share one colour, so a few matches still come out with two similar shirts: for example Inter (blue and black stripes) against Udinese in their plain blue second kit. The kit data is right (Udinese's real second kit is plain blue); the choice rule is the game's own. A better rule is planned for 4.3.x; until then you can change the kits by hand in SELECT KITS before the match.",
+  "t": "Le choix automatique des maillots accepte une paire de maillots quand ils ne partagent qu'une couleur, donc quelques matchs ressortent encore avec deux maillots semblables : par exemple l'Inter (rayures bleues et noires) contre l'Udinese dans son deuxième maillot bleu uni. Les données des maillots sont justes (le vrai deuxième maillot de l'Udinese est bleu uni) ; la règle de choix est celle du jeu. Une meilleure règle est prévue pour la 4.3.x ; d'ici là vous pouvez changer les maillots à la main dans SELECT KITS avant le match."
+ },
+ "61b7e40280f5": {
+  "en": "Preseason friendlies: what the calendar shows (correction to the 4.2 notes)",
+  "t": "Matchs amicaux de préparation : ce que montre le calendrier (correction des notes de la 4.2)"
+ },
+ "8c7d53f50214": {
+  "en": "The 4.2 notes said that the friendlies \"are in the calendar\". More exactly: the page PRESEASON FRIENDLIES lists all four opponents from the start. In the calendar a friendly appears only after the previous one has been played, one at a time, so at the start of the summer you see just the first.",
+  "t": "Les notes de la 4.2 disaient que les matchs amicaux « sont dans le calendrier ». Plus exactement : la page PRESEASON FRIENDLIES liste les quatre adversaires dès le début. Dans le calendrier, un match amical n'apparaît qu'après que le précédent a été joué, un par un, donc au début de l'été vous ne voyez que le premier."
+ },
+ "6cf71ce1157d": {
+  "en": "Preseason friendlies: the list title in VIEW COMPETITIONS",
+  "t": "Matchs amicaux de préparation : le titre de la liste dans VIEW COMPETITIONS"
+ },
+ "8bc3e782fe1f": {
+  "en": "When you open the friendlies entry in VIEW COMPETITIONS, the screen shows all four preseason friendlies and its title is now the plural, as the game's own record names it: FRIENDLIES / AMICHEVOLI / MAT. AMICAUX / TESTSPIELE (in 4.2 it said the singular, as for a single friendly). A single friendly, and the calendar, keep the singular.",
+  "t": "Quand vous ouvrez l'entrée des matchs amicaux dans VIEW COMPETITIONS, l'écran montre les quatre matchs amicaux de préparation et son titre est maintenant au pluriel, comme le palmarès du jeu les nomme : FRIENDLIES / AMICHEVOLI / MAT. AMICAUX / TESTSPIELE (en 4.2 il était au singulier, comme pour un seul match amical). Un match amical seul, et le calendrier, gardent le singulier."
  }
 }
