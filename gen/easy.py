@@ -169,29 +169,29 @@ def mister(lang):
 
 PL = {
  'en': ('World 2026-27 player list',
-        'Every player of the World 2026-27 (mod 4.1.2) with club, position, all 7 skills and price: handy for spotting bargains on the transfer market. CSV file: it opens in Excel, LibreOffice or Google Sheets.',
+        'Every player of the World 2026-27 (mod 4.3) with club, position, all 7 skills and price: handy for spotting bargains on the transfer market. CSV file: it opens in Excel, LibreOffice or Google Sheets.',
         'Download the player list (CSV)',
         ('CSV column', 'Letter in your game', 'Meaning'),
         [('P','P','passing'),('V','V','shot power'),('H','H','heading'),('T','T','tackling'),('C','C','ball control'),('S','S','speed'),('F','F','finishing')],
-        'A starred skill in the game (key skill) is listed in the key_skills column. Skills go from 0 to 7.'),
+        'A starred skill in the game (key skill) is listed in the key_skills column. Skills go from 0 to 7. These are the starting values: during a career, prices can be a little different.'),
  'it': ('Lista giocatori Mondo 2026-27',
-        'Tutti i giocatori del Mondo 2026-27 (mod 4.1.2) con squadra, ruolo, le 7 abilità e il prezzo: comoda per scovare gli affari sul mercato. File CSV: si apre con Excel, LibreOffice o Google Fogli.',
+        'Tutti i giocatori del Mondo 2026-27 (mod 4.3) con squadra, ruolo, le 7 abilità e il prezzo: comoda per scovare gli affari sul mercato. File CSV: si apre con Excel, LibreOffice o Google Fogli.',
         'Scarica la lista giocatori (CSV)',
         ('Colonna del CSV', 'Lettera nel tuo gioco', 'Significato'),
         [('P','P','passaggio'),('V','C','tiro (potenza)'),('H','T','colpo di testa'),('T','F','contrasto (in gioco "FALCIARE")'),('C','A','controllo palla (in gioco "AGILITA\'")'),('S','V','velocità'),('F','S','finalizzazione (in gioco "SEGNARE")')],
-        'Un\'abilità con la stella nel gioco (abilità chiave) è indicata nella colonna key_skills. Le abilità vanno da 0 a 7.'),
+        'Un\'abilità con la stella nel gioco (abilità chiave) è indicata nella colonna key_skills. Le abilità vanno da 0 a 7. Sono i valori di partenza: durante una carriera i prezzi possono essere un po\' diversi.'),
  'fr': ('Liste des joueurs du Monde 2026-27',
-        'Tous les joueurs du Monde 2026-27 (mod 4.1.2) avec club, poste, les 7 qualités et le prix : pratique pour repérer les bonnes affaires sur le marché des transferts. Fichier CSV : il s\'ouvre dans Excel, LibreOffice ou Google Sheets.',
+        'Tous les joueurs du Monde 2026-27 (mod 4.3) avec club, poste, les 7 qualités et le prix : pratique pour repérer les bonnes affaires sur le marché des transferts. Fichier CSV : il s\'ouvre dans Excel, LibreOffice ou Google Sheets.',
         'Télécharger la liste des joueurs (CSV)',
         ('Colonne du CSV', 'Lettre dans votre jeu', 'Signification'),
         [('P','P','passe'),('V','R','tir (puissance)'),('H','T','jeu de tête'),('T','I','tacle'),('C','C','contrôle du ballon'),('S','V','vitesse'),('F','A','finition')],
-        'Une qualité marquée d\'une étoile dans le jeu (qualité clé) figure dans la colonne key_skills. Les qualités vont de 0 à 7.'),
+        'Une qualité marquée d\'une étoile dans le jeu (qualité clé) figure dans la colonne key_skills. Les qualités vont de 0 à 7. Ce sont les valeurs de départ : pendant une carrière, les prix peuvent être un peu différents.'),
  'de': ('Spielerliste Welt 2026-27',
-        'Alle Spieler der Welt 2026-27 (Mod 4.1.2) mit Verein, Position, allen 7 Fähigkeiten und Preis: praktisch, um auf dem Transfermarkt Schnäppchen zu finden. CSV-Datei: öffnet sich in Excel, LibreOffice oder Google Sheets.',
+        'Alle Spieler der Welt 2026-27 (Mod 4.3) mit Verein, Position, allen 7 Fähigkeiten und Preis: praktisch, um auf dem Transfermarkt Schnäppchen zu finden. CSV-Datei: öffnet sich in Excel, LibreOffice oder Google Sheets.',
         'Spielerliste herunterladen (CSV)',
         ('CSV-Spalte', 'Buchstabe in Ihrem Spiel', 'Bedeutung'),
         [('P','P','Passen'),('V','G','Schießen (Schusskraft)'),('H','K','Kopfball'),('T','Z','Tackling'),('C','B','Ballkontrolle'),('S','S','Geschwindigkeit'),('F','A','Abschluss')],
-        'Eine Fähigkeit mit Stern im Spiel (Schlüsselfähigkeit) steht in der Spalte key_skills. Die Fähigkeiten gehen von 0 bis 7.'),
+        'Eine Fähigkeit mit Stern im Spiel (Schlüsselfähigkeit) steht in der Spalte key_skills. Die Fähigkeiten gehen von 0 bis 7. Das sind die Startwerte: Während einer Karriere können die Preise etwas abweichen.'),
 }
 
 
@@ -199,6 +199,6 @@ def players(lang):
     h, d, b, th, rows, k = PL[lang]
     tb = ''.join(f'<tr><td><code>{E(a)}</code></td><td><strong>{E(c)}</strong></td><td>{E(m)}</td></tr>' for a, c, m in rows)
     return (f'<h2 id="players">{E(h)}</h2><p>{E(d)}</p>'
-            f'<p><a class="btn" href="/static/players-2627-4.1.2.csv" download>{E(b)}</a></p>'
+            f'<p><a class="btn" href="/static/players-2627-4.3.csv" download>{E(b)}</a></p>'
             f'<table class="saves"><thead><tr>' + ''.join(f'<th>{E(x)}</th>' for x in th) + f'</tr></thead><tbody>{tb}</tbody></table>'
             f'<p class="note">{E(k)}</p>')
