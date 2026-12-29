@@ -445,7 +445,7 @@ def roadmap(t):
     return (f'<p><span class="next-tag px">4.2</span> {esc(t["road42"])}</p>'
             f'<p><span class="next-tag px">»</span> {esc(t["road_ecc"])}</p>'
             f'<p><span class="next-tag px">4.3</span> {esc(t["road43"])}</p>')
-WARN_FOREIGN = False   # urgent notice: remove when the fixed 4.0 is out (Regia 2026-10-22)
+WARN_FOREIGN = True    # 29/12: the three 4.3 crashes (Davide 'Mettiamoli e avvisiamo pubblico'); back to False when 4.3.1 is out
 
 
 def warn_banner(lang):

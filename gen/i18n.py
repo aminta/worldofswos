@@ -33,7 +33,7 @@ T = {
  'en': dict(
     joy_h='Joypad ready',
     joy_text='On GOG the patcher sets up the joypad (stick and d-pad) with a ready calibration. The keyboard still works, and with no joypad the game switches to the keyboard by itself.',
-    warn_foreign="Warning: in the 22/10 build of 4.0, in the World 2026-27 career, buying a player from the foreign market (VIEW FOREIGN PLAYER MARKET) closes the game. Please don't buy from the foreign market in that career: a fixed 4.0 is coming within hours. Other transfers and other careers work.",
+    warn_foreign="Mod 4.3: in a career the game can close in three cases. 1) Buying a player from the second page of a club's squad, for example Rashford from Manchester United. 2) Opening TOP GOAL SCORERS after the first league goals, with some clubs. 3) Opening VIEW SQUADS after a friendly. How to avoid it: save your career before you buy a player and before a friendly, and leave those two pages closed for now. If the game closes, load your save and choose another player. An update that fixes all three is on its way.",
     og_title='SWOS 96/97 Mod 4.0 - World 2026-27',
     next401_cups='National cups follow promotions and relegations: each season\'s entrants come from the current divisions (e.g. a club promoted to Serie C plays the Coppa Italia Serie C).', next401_cal='The two-line calendar labels of the UEFA qualifying rounds fitted.',
     next401_rc12=['Serie D: the Poule Scudetto and the group play-off when your club rests on the last matchday.'],
@@ -194,7 +194,7 @@ T = {
  'it': dict(
     joy_h='Joypad pronto',
     joy_text='Su GOG il patcher configura il joypad (levetta e croce direzionale) con una taratura già pronta. La tastiera funziona come prima, e se non c\'è nessun joypad il gioco passa da solo alla tastiera.',
-    warn_foreign='Avviso: nella 4.0 del 22/10, nella carriera Mondo 2026-27, acquistare un giocatore dal mercato estero (VISUAL. MERCATO STRANIERO) chiude il gioco. Non acquistare giocatori dal mercato estero in quella carriera: una 4.0 corretta arriva entro poche ore. Gli altri trasferimenti e le altre carriere funzionano.',
+    warn_foreign="Mod 4.3: in carriera il gioco può chiudersi in tre casi. 1) Se compri un giocatore dalla seconda pagina della rosa di un club, per esempio Rashford dal Manchester United. 2) Se apri CAPO CANNONIERI NAZIONALE dopo i primi gol di campionato, con alcune squadre. 3) Se apri VIS. SQUADRE dopo un'amichevole. Come evitarlo: salva la carriera prima di comprare un giocatore e prima di un'amichevole, e per ora non aprire quelle due pagine. Se il gioco si chiude, ricarica il salvataggio e scegli un altro giocatore. Stiamo preparando un aggiornamento che corregge tutti e tre i casi.",
     og_title='SWOS 96/97 Mod 4.0 - Mondo 2026-27',
     next401_cups='Le coppe nazionali seguono promozioni e retrocessioni: le partecipanti di ogni stagione vengono dalle divisioni attuali (per esempio una squadra promossa in Serie C gioca la Coppa Italia Serie C).', next401_cal='Le etichette su due righe dei turni preliminari UEFA nel calendario sistemate.',
     next401_rc12=['Serie D: la Poule Scudetto e il play-off del girone quando la tua squadra riposa all\'ultima giornata.'],
@@ -353,7 +353,7 @@ T = {
  'fr': dict(
     joy_h='Manette prête',
     joy_text="Sur GOG, le patcher configure la manette (stick et croix directionnelle) avec un étalonnage prêt à l'emploi. Le clavier fonctionne comme avant, et sans manette le jeu passe tout seul au clavier.",
-    warn_foreign="Avertissement : dans la version 4.0 du 22/10, dans la carrière Monde 2026-27, acheter un joueur sur le marché étranger (VOIR MARCHE ETRANG JOUEURS DISPO) ferme le jeu. N'achetez pas de joueurs sur le marché étranger dans cette carrière : une 4.0 corrigée arrive d'ici quelques heures. Les autres transferts et les autres carrières fonctionnent.",
+    warn_foreign="Mod 4.3 : en carrière, le jeu peut se fermer dans trois cas. 1) Si vous achetez un joueur de la deuxième page de l'effectif d'un club, par exemple Rashford à Manchester United. 2) Si vous ouvrez MEILLEURS BUTEURS après les premiers buts du championnat, avec certains clubs. 3) Si vous ouvrez VOIR LES EQUIPES après un match amical. Pour l'éviter : sauvegardez votre carrière avant d'acheter un joueur et avant un match amical, et n'ouvrez pas ces deux pages pour le moment. Si le jeu se ferme, rechargez votre sauvegarde et choisissez un autre joueur. Une mise à jour qui corrige les trois cas est en préparation.",
     og_title='SWOS 96/97 Mod 4.0 - Monde 2026-27',
     next401_cups="Les coupes nationales suivent les montées et les relégations : les participants de chaque saison viennent des divisions actuelles (par exemple, un club promu en Serie C joue la Coppa Italia Serie C).", next401_cal='Les libellés sur deux lignes des tours de qualification UEFA dans le calendrier ajustés.',
     next401_rc12=["Serie D : la Poule Scudetto et le barrage du groupe quand votre club est au repos lors de la dernière journée."],
@@ -516,7 +516,7 @@ T = {
  'de': dict(
     joy_h='Gamepad startklar',
     joy_text='Auf GOG richtet der Patcher das Gamepad (Stick und Steuerkreuz) mit einer fertigen Kalibrierung ein. Die Tastatur funktioniert weiter, und ohne Gamepad schaltet das Spiel selbst auf die Tastatur um.',
-    warn_foreign='Warnung: In der 4.0 vom 22.10. beendet in der Karriere Welt 2026-27 der Kauf eines Spielers auf dem Ausländischen Spielermarkt (AUSLÄNDISCHN SPIELERMARKT ANZEIG) das Spiel. Bitte in dieser Karriere keine Spieler auf dem Ausländischen Spielermarkt kaufen: Eine korrigierte 4.0 kommt in wenigen Stunden. Die anderen Transfers und die anderen Karrieren funktionieren.',
+    warn_foreign='Mod 4.3: In der Karriere kann sich das Spiel in drei Fällen beenden. 1) Wenn du einen Spieler von der zweiten Seite des Kaders eines Vereins kaufst, zum Beispiel Rashford von Manchester United. 2) Wenn du nach den ersten Ligatoren BESTE TORSCHÜTZEN öffnest, bei einigen Vereinen. 3) Wenn du nach einem Freundschaftsspiel MANNSCH ANZEIG öffnest. So vermeidest du es: Speichere die Karriere vor jedem Spielerkauf und vor jedem Freundschaftsspiel, und öffne diese beiden Seiten vorerst nicht. Wenn sich das Spiel beendet, lade deinen Spielstand und wähle einen anderen Spieler. Ein Update, das alle drei Fälle behebt, ist in Arbeit.',
     og_title='SWOS 96/97 Mod 4.0 - Welt 2026-27',
     next401_cups='Landespokale folgen Auf- und Abstiegen: Die Teilnehmer jeder Saison kommen aus den aktuellen Spielklassen (zum Beispiel spielt ein in die Serie C aufgestiegener Verein die Coppa Italia Serie C).', next401_cal='Die zweizeiligen Kalenderbezeichnungen der UEFA-Qualifikationsrunden angepasst.',
     next401_rc12=['Serie D: die Poule Scudetto und das Staffel-Playoff, wenn dein Verein am letzten Spieltag spielfrei hat.'],
