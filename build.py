@@ -499,6 +499,55 @@ def saves45(lang):
             f'<p class="n">{esc(w)}</p><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in steps) + f'</ol><p class="n">{esc(end)}</p></div></div>')
 
 
+ROLES431 = True        # 30/12: notice, ROLES YES may close the game in 4.3 / 4.3.1 (a full back out of position; Davide's ok 30/12): off with 5.0
+ROLES431_T = {         # title, two paragraphs, how, the steps, the end
+    'it': ("SWOS 4.3 e 4.3.1: se hai acceso RUOLI, per ora spegnilo",
+           "Con RUOLI SÌ il gioco può chiudersi prima di una partita, quando un terzino gioca fuori ruolo, nella tua squadra o in quella del computer. RUOLI è spento di partenza: se non l'hai mai acceso, non devi fare niente.",
+           "Se l'hai acceso, fai così, una volta per ogni carriera:",
+           ("Carica la carriera.",
+            "Premi ESCI per tornare al menu principale. La carriera resta aperta: non caricarne un'altra.",
+            "Vai in OPZIONI, voce GAMEPLAY: su PERSONALIZZATO premi FUOCO, metti RUOLI su NO e premi INDIETRO.",
+            "Esci dalle opzioni e premi CONTINUA CARRIERA.",
+            "Salva la carriera."),
+           "Spegnerlo prima di caricare la carriera non basta: ogni carriera ha la sua impostazione. La correzione arriva con la 5.0."),
+    'en': ("SWOS 4.3 and 4.3.1: if you turned ROLES on, please turn it off for now",
+           "With ROLES YES the game may close before a match when a full back plays out of position, in your team or in the computer's. ROLES is off at the start: if you never turned it on, there is nothing to do.",
+           "If you did, do this once for each career:",
+           ("Load the career.",
+            "Press EXIT to go back to the main menu. The career stays open: do not load another one.",
+            "Go to OPTIONS, GAMEPLAY row: on CUSTOM press FIRE, set ROLES to NO and press BACK.",
+            "Leave the options and press CONTINUE CAREER.",
+            "Save the career."),
+           "Turning it off before you load the career is not enough: each career keeps its own setting. The fix comes with 5.0."),
+    'fr': ("SWOS 4.3 et 4.3.1 : si vous avez activé APTITUDES PAR POSTE, désactivez-la pour l'instant",
+           "Avec l'option APTITUDES PAR POSTE activée, le jeu peut se fermer avant un match quand un arrière latéral joue hors de son poste, dans votre équipe ou dans celle de l'ordinateur. Elle est désactivée au départ : si vous ne l'avez jamais activée, il n'y a rien à faire.",
+           "Si vous l'avez activée, faites ceci une fois pour chaque carrière :",
+           ("Chargez la carrière.",
+            "Appuyez sur QUITTER pour revenir au menu principal. La carrière reste ouverte : n'en chargez pas une autre.",
+            "Allez dans les options, ligne GAMEPLAY : sur PERSONNALISE appuyez sur FEU, désactivez APTITUDES PAR POSTE et appuyez sur RETOUR.",
+            "Quittez les options et appuyez sur CONTINUER CARRIERE.",
+            "Sauvegardez la carrière."),
+           "La désactiver avant de charger la carrière ne suffit pas : chaque carrière garde son propre réglage. La correction arrive avec la 5.0."),
+    'de': ("SWOS 4.3 und 4.3.1: Wenn du SPIELERTYPEN eingeschaltet hast, schalte es vorerst aus",
+           "Mit eingeschalteten SPIELERTYPEN kann sich das Spiel vor einer Partie schließen, wenn ein Außenverteidiger auf einer anderen Position spielt, in deiner Mannschaft oder in der des Computers. Am Anfang ist die Option ausgeschaltet: Wenn du sie nie eingeschaltet hast, musst du nichts tun.",
+           "Falls doch, mach das einmal für jede Karriere:",
+           ("Lade die Karriere.",
+            "Drücke ENDE, um zum Hauptmenü zurückzukehren. Die Karriere bleibt offen: Lade keine andere.",
+            "Gehe in die Optionen, Zeile SPIELWEISE: Drücke bei INDIVIDUELL FEUER, schalte SPIELERTYPEN aus und drücke ZURUECK.",
+            "Verlasse die Optionen und drücke FORTFAHREN KARRIERE.",
+            "Speichere die Karriere."),
+           "Es vor dem Laden der Karriere auszuschalten reicht nicht: Jede Karriere behält ihre eigene Einstellung. Die Korrektur kommt mit 5.0."),
+}
+
+
+def roles431(lang):
+    if not ROLES431:
+        return ''
+    h, a, w, steps, end = ROLES431_T[lang]
+    return (f'<div class="warn" id="roles431"><b class="px">!</b><div><p>{esc(h)}</p><p class="n">{esc(a)}</p><p class="n">{esc(w)}</p><ol>'
+            + ''.join(f'<li>{esc(x)}</li>' for x in steps) + f'</ol><p class="n">{esc(end)}</p></div></div>')
+
+
 def out42(lang):
     """The home after the 4.2 release: what is new, with links to the Gameplay page and the 4.2 news."""
     if not REL42:
@@ -626,7 +675,7 @@ def home(d, lang):
                                    f'<span>{esc(t["soon_dl"])}</span><i>{esc(t["soon_test"])}</i></p>'))
     body = f'''<section class="hero"><div class="wrap">{sticker}
 {logo_svg(240, t['site']).replace('<svg ', '<svg class="logo" ', 1)}
-{warn_banner(lang)}{saves45(lang)}<p class="px" style="color:var(--dim);margin:0 0 14px">{esc(t['kicker'])}</p>
+{warn_banner(lang)}{roles431(lang)}{saves45(lang)}<p class="px" style="color:var(--dim);margin:0 0 14px">{esc(t['kicker'])}</p>
 <h1>{esc(t['tagline'])}</h1>
 <p class="tagline">{esc(t['concept'])}</p>
 <p class="lead">{esc(t['lead'])}</p>
@@ -989,7 +1038,7 @@ def install_page(d, lang):
     ids = ['gogwin', 'gogmac', 'cdrom']
     cases = ''.join(f'<h2 id="{ids[i] if i < len(ids) else "case%d" % i}">{esc(h)}</h2><ul>' + ''.join(f'<li>{text(x)}</li>' for x in items) + '</ul>'
                     for i, (h, items) in enumerate(g['cases']) if 'MISTER_DRAFT' not in items)       # MiSTer: held
-    body = f'''<div class="wrap page-head"><h1>{esc(g['title'])}</h1>{warn_banner(lang)}{saves45(lang)}<p>{esc(g['lead'])}</p></div>
+    body = f'''<div class="wrap page-head"><h1>{esc(g['title'])}</h1>{warn_banner(lang)}{roles431(lang)}{saves45(lang)}<p>{esc(g['lead'])}</p></div>
 <div class="wrap doc">{easy.banner(lang)}{video_block(lang)}{easy.which(lang)}<h2>{esc(g['section'])}</h2><ol class="steps">{steps}</ol>
 <p class="panel" id="manual" style="margin-top:16px">{esc(g['fallback'])}{(' ' + esc(t['progfiles_manual'])) if RELEASED else ''}</p>
 {easy.progfiles(lang, newfolder=True)}{cases}{launch_block(lang)}{easy.firstmatch(lang)}{easy.players(lang)}{saves_table(lang)}{joypad_block(lang)}</div>'''
