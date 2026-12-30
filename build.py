@@ -454,6 +454,51 @@ def warn_banner(lang):
     return (f'<div class="warn" role="alert"><b class="px">!</b><p>{esc(T[lang]["warn_foreign"])} <a href="{RELEASE_PAGE}">{esc(T[lang]["cur40"])}</a></p></div>')
 
 
+SAVES45 = True         # 30/12: notice, more than 45 saved games (LOAD / SAVE open or overwrite another one; Davide's ok 30/12): off with 5.0
+SAVES45_T = {          # title, two paragraphs, 'what to do', the steps, the end
+    'it': ("Attenzione se hai più di 45 salvataggi",
+           "Se nella cartella del gioco hai più di 45 file fra carriere, stagioni e tornei salvati, la schermata CARICA può aprire una carriera diversa da quella che scegli. Con più di 45 carriere anche SALVA può sbagliare: se scegli un nome già in elenco, può scrivere sopra un'altra carriera. I salvataggi oltre il quarantacinquesimo non compaiono nell'elenco.",
+           "È un difetto del gioco originale del 1996, quindi riguarda tutte le versioni, con o senza la mod. I file salvati sono sani: sbaglia solo la schermata.",
+           "Che cosa fare:",
+           ("Conta i file .CAR, .SEA, .DIY e .PRE nella cartella del gioco.",
+            "Se sono più di 45, sposta quelli che non usi in un'altra cartella. Per ogni carriera sposta anche i file con lo stesso nome (.MKT, .SWE, .DBE), se ci sono.",
+            "Per usarli di nuovo, rimettili nella cartella del gioco."),
+           "Se hai 45 file o meno non devi fare niente. La correzione arriva con la 5.0."),
+    'en': ("Please read if you have more than 45 saved games",
+           "If your game folder holds more than 45 saved careers, seasons and competitions, the LOAD screen may open a different career from the one you choose. With more than 45 careers SAVE can go wrong too: if you pick a name already in the list, it may overwrite another career. Saved games past the 45th are not shown in the list.",
+           "This is a bug of the original 1996 game, so it affects every version, with or without the mod. Your saved files are fine: only the screen gets it wrong.",
+           "What to do:",
+           ("Count the .CAR, .SEA, .DIY and .PRE files in the game folder.",
+            "If there are more than 45, move the ones you do not use to another folder. For each career, also move the files with the same name (.MKT, .SWE, .DBE), if there are any.",
+            "To use them again, put them back in the game folder."),
+           "If you have 45 files or fewer, there is nothing to do. The fix comes with 5.0."),
+    'fr': ("À lire si vous avez plus de 45 sauvegardes",
+           "Si le dossier du jeu contient plus de 45 fichiers entre carrières, saisons et tournois sauvegardés, l'écran de chargement peut ouvrir une autre carrière que celle que vous choisissez. Avec plus de 45 carrières, la sauvegarde peut se tromper aussi : si vous choisissez un nom déjà dans la liste, elle peut écraser une autre carrière. Les sauvegardes au-delà de la 45e n'apparaissent pas dans la liste.",
+           "C'est un défaut du jeu original de 1996 : il concerne donc toutes les versions, avec ou sans le mod. Vos fichiers sont intacts : seul l'écran se trompe.",
+           "Que faire :",
+           ("Comptez les fichiers .CAR, .SEA, .DIY et .PRE dans le dossier du jeu.",
+            "S'il y en a plus de 45, déplacez ceux que vous n'utilisez pas dans un autre dossier. Pour chaque carrière, déplacez aussi les fichiers du même nom (.MKT, .SWE, .DBE), s'il y en a.",
+            "Pour les utiliser à nouveau, remettez-les dans le dossier du jeu."),
+           "Si vous avez 45 fichiers ou moins, il n'y a rien à faire. La correction arrive avec la 5.0."),
+    'de': ("Bitte lesen, wenn du mehr als 45 Spielstände hast",
+           "Wenn im Spielordner mehr als 45 gespeicherte Karrieren, Saisons und Turniere liegen, kann der Ladebildschirm eine andere Karriere öffnen als die gewählte. Bei mehr als 45 Karrieren kann auch das Speichern danebengehen: Wählst du einen Namen, der schon in der Liste steht, kann eine andere Karriere überschrieben werden. Spielstände nach dem 45. erscheinen nicht in der Liste.",
+           "Das ist ein Fehler des Originalspiels von 1996 und betrifft daher alle Versionen, mit oder ohne Mod. Deine Dateien sind in Ordnung: Nur der Bildschirm irrt sich.",
+           "Was tun:",
+           ("Zähle die Dateien .CAR, .SEA, .DIY und .PRE im Spielordner.",
+            "Sind es mehr als 45, verschiebe die nicht benötigten in einen anderen Ordner. Verschiebe bei jeder Karriere auch die Dateien mit demselben Namen (.MKT, .SWE, .DBE), falls vorhanden.",
+            "Um sie wieder zu benutzen, lege sie zurück in den Spielordner."),
+           "Bei 45 Dateien oder weniger musst du nichts tun. Die Korrektur kommt mit 5.0."),
+}
+
+
+def saves45(lang):
+    if not SAVES45:
+        return ''
+    h, a, b, w, steps, end = SAVES45_T[lang]
+    return (f'<div class="warn" id="saves45"><b class="px">!</b><div><p>{esc(h)}</p><p class="n">{esc(a)}</p><p class="n">{esc(b)}</p>'
+            f'<p class="n">{esc(w)}</p><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in steps) + f'</ol><p class="n">{esc(end)}</p></div></div>')
+
+
 def out42(lang):
     """The home after the 4.2 release: what is new, with links to the Gameplay page and the 4.2 news."""
     if not REL42:
@@ -581,7 +626,7 @@ def home(d, lang):
                                    f'<span>{esc(t["soon_dl"])}</span><i>{esc(t["soon_test"])}</i></p>'))
     body = f'''<section class="hero"><div class="wrap">{sticker}
 {logo_svg(240, t['site']).replace('<svg ', '<svg class="logo" ', 1)}
-{warn_banner(lang)}<p class="px" style="color:var(--dim);margin:0 0 14px">{esc(t['kicker'])}</p>
+{warn_banner(lang)}{saves45(lang)}<p class="px" style="color:var(--dim);margin:0 0 14px">{esc(t['kicker'])}</p>
 <h1>{esc(t['tagline'])}</h1>
 <p class="tagline">{esc(t['concept'])}</p>
 <p class="lead">{esc(t['lead'])}</p>
@@ -944,7 +989,7 @@ def install_page(d, lang):
     ids = ['gogwin', 'gogmac', 'cdrom']
     cases = ''.join(f'<h2 id="{ids[i] if i < len(ids) else "case%d" % i}">{esc(h)}</h2><ul>' + ''.join(f'<li>{text(x)}</li>' for x in items) + '</ul>'
                     for i, (h, items) in enumerate(g['cases']) if 'MISTER_DRAFT' not in items)       # MiSTer: held
-    body = f'''<div class="wrap page-head"><h1>{esc(g['title'])}</h1>{warn_banner(lang)}<p>{esc(g['lead'])}</p></div>
+    body = f'''<div class="wrap page-head"><h1>{esc(g['title'])}</h1>{warn_banner(lang)}{saves45(lang)}<p>{esc(g['lead'])}</p></div>
 <div class="wrap doc">{easy.banner(lang)}{video_block(lang)}{easy.which(lang)}<h2>{esc(g['section'])}</h2><ol class="steps">{steps}</ol>
 <p class="panel" id="manual" style="margin-top:16px">{esc(g['fallback'])}{(' ' + esc(t['progfiles_manual'])) if RELEASED else ''}</p>
 {easy.progfiles(lang, newfolder=True)}{cases}{launch_block(lang)}{easy.firstmatch(lang)}{easy.players(lang)}{saves_table(lang)}{joypad_block(lang)}</div>'''
