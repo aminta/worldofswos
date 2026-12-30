@@ -50,9 +50,9 @@ if REL42:
 REL43 = True   # 4.3 live: Davide 'vai naturalmente pubblica anche sul sito immediatamente dopo' 07/12
 import o43                                                  # noqa: E402
 if REL43:
-    PATCHER = REPO + '/releases/download/v4.3/swos-9697-mod-patcher.html'
-    RELEASE_PAGE = REPO + '/releases/tag/v4.3'
-    PATCHER_MD5 = 'c7b8420eff99bc10c0fbe06422a8efb4'    # = git show f3226a8:release/swos-9697-mod-patcher.html (GitHub asset 15632880 B)
+    PATCHER = REPO + '/releases/download/v4.3.1/swos-9697-mod-patcher.html'
+    RELEASE_PAGE = REPO + '/releases/tag/v4.3.1'
+    PATCHER_MD5 = 'e082545a91ce388e1d91c9cc6ba05ae8'    # 4.3.1 (30/12) = git show v4.3.1:release/swos-9697-mod-patcher.html (GitHub asset 15651205 B)
 for _l in LANGS:
     T[_l]['nav_gameplay'] = gameplay.P[_l]['nav']
     if REL42:
@@ -445,13 +445,13 @@ def roadmap(t):
     return (f'<p><span class="next-tag px">4.2</span> {esc(t["road42"])}</p>'
             f'<p><span class="next-tag px">»</span> {esc(t["road_ecc"])}</p>'
             f'<p><span class="next-tag px">4.3</span> {esc(t["road43"])}</p>')
-WARN_FOREIGN = True    # 29/12: the three 4.3 crashes (Davide 'Mettiamoli e avvisiamo pubblico'); back to False when 4.3.1 is out
+WARN_FOREIGN = True    # 30/12: the notice now says '4.3.1 is out, please update' (until 5.0)
 
 
 def warn_banner(lang):
     if not WARN_FOREIGN:
         return ''
-    return (f'<div class="warn" role="alert"><b class="px">!</b><p>{esc(T[lang]["warn_foreign"])}</p></div>')
+    return (f'<div class="warn" role="alert"><b class="px">!</b><p>{esc(T[lang]["warn_foreign"])} <a href="{RELEASE_PAGE}">{esc(T[lang]["cur40"])}</a></p></div>')
 
 
 def out42(lang):
